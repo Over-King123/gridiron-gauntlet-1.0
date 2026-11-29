@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20261129-01",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "question": "Antonio Gates never took a snap in college. The Chargers signed him in 2003 straight off the basketball court at which school?",
+    "answers": [
+      "Kent State",
+      "Michigan State",
+      "Cincinnati",
+      "Toledo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gates had first enrolled at Michigan State hoping to play both sports, then stopped at Eastern Michigan and a junior college before starring for Kent State; he became a Hall of Fame tight end with the Chargers.",
+    "source": "https://en.wikipedia.org/wiki/Antonio_Gates"
+  },
+  {
+    "id": "d20261129-02",
+    "league": "FBS",
+    "category": "players and careers",
+    "difficulty": 1,
+    "question": "Florida State's 1993 Heisman winner Charlie Ward skipped the NFL for the NBA. Which team took him in the first round in 1994 and kept him for nearly a decade?",
+    "answers": [
+      "New York Knicks",
+      "Orlando Magic",
+      "Miami Heat",
+      "Boston Celtics"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Knicks drafted Ward 26th overall in 1994, and he spent 1994 to 2004 in New York before brief stops with the Spurs and Rockets.",
+    "source": "https://en.wikipedia.org/wiki/Charlie_Ward"
+  },
+  {
+    "id": "d20261129-03",
+    "league": "FBS",
+    "category": "recruiting/college careers",
+    "difficulty": 1,
+    "question": "Before his stops at Oklahoma and Oregon, Hawaii native Dillon Gabriel began his college career at which school?",
+    "answers": [
+      "UCF",
+      "Hawaii",
+      "UCLA",
+      "Houston"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gabriel picked UCF over Georgia and USC, and after leaving he committed to UCLA before flipping to Oklahoma without ever playing for the Bruins.",
+    "source": "https://www.espn.com/college-football/story/_/id/39075575/former-sooners-qb-dillon-gabriel-announces-transfer-oregon"
+  },
+  {
+    "id": "d20261129-04",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 2,
+    "question": "After Garden City Community College and a dismissal from Oklahoma State, Tyreek Hill played his final college season in 2015 at which school?",
+    "answers": [
+      "West Alabama",
+      "Garden City CC",
+      "Southern Miss",
+      "Troy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kansas City took Hill out of Division II West Alabama in the fifth round of the 2016 draft, 165th overall.",
+    "source": "https://en.wikipedia.org/wiki/Tyreek_Hill"
+  },
+  {
+    "id": "d20261129-05",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Jonathan Taylor ran away with the 2021 NFL rushing title with 1,811 yards. Who finished a distant second?",
+    "answers": [
+      "Nick Chubb",
+      "Joe Mixon",
+      "Najee Harris",
+      "Dalvin Cook"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chubb ran for 1,259 yards in 14 games for Cleveland, more than 550 behind Taylor; Mixon (1,205) and rookie Najee Harris (1,200) were right behind him.",
+    "source": "https://www.statmuse.com/nfl/ask/rushing-yard-leader-nfl-2021"
+  },
+  {
+    "id": "d20261129-06",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Northwestern's 1995 Big Ten champions reached the Rose Bowl behind a running back who finished fourth in the Heisman voting. Who was he?",
+    "answers": [
+      "Darnell Autry",
+      "Damien Anderson",
+      "Tyrell Sutton",
+      "Justin Jackson"
+    ],
+    "correctIndex": 0,
+    "explanation": "Autry ran for 1,785 yards and 17 touchdowns in 1995 as the Wildcats went from perennial losers to Pasadena.",
+    "source": "https://en.wikipedia.org/wiki/Darnell_Autry"
+  },
+  {
+    "id": "d20261129-07",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Which Penn State tight end won the 2024 John Mackey Award as the nation's top tight end?",
+    "answers": [
+      "Tyler Warren",
+      "Colston Loveland",
+      "Harold Fannin Jr.",
+      "Mason Taylor"
+    ],
+    "correctIndex": 0,
+    "explanation": "Warren took over from two-time winner Brock Bowers of Georgia and finished 2024 with 104 catches for 1,233 yards, bowl games included.",
+    "source": "https://www.sports-reference.com/cfb/awards/mackey.html"
+  },
+  {
+    "id": "d20261129-08",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Saquon Barkley ran for 255 yards against the Rams on November 24, 2024, setting the Eagles' single-game rushing record. Whose franchise mark did he break?",
+    "answers": [
+      "LeSean McCoy",
+      "Brian Westbrook",
+      "Wilbert Montgomery",
+      "Miles Sanders"
+    ],
+    "correctIndex": 0,
+    "explanation": "McCoy's 217 yards came in the 2013 'Snow Bowl' against Detroit; Barkley's night in the 37-20 win included touchdown runs of 70 and 72 yards.",
+    "source": "https://www.philadelphiaeagles.com/news/saquon-barkley-eagles-rams-historic-255-yard-performance-i-cant-do-it-alone"
+  },
+  {
+    "id": "d20261129-09",
+    "league": "NFL",
+    "category": "stat line",
+    "difficulty": 3,
+    "question": "Ja'Marr Chase won the 2024 receiving triple crown with 127 catches and 17 touchdowns. How many receiving yards did he finish with?",
+    "answers": [
+      "1,708",
+      "1,647",
+      "1,744",
+      "1,799"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chase became the first triple crown receiver since Cooper Kupp in 2021 and just the sixth of the Super Bowl era.",
+    "source": "https://www.nfl.com/news/bengals-jamarr-chase-wins-receiving-triple-crown"
+  },
+  {
+    "id": "d20261129-10",
+    "league": "FBS",
+    "category": "stat line",
+    "difficulty": 3,
+    "question": "Colorado's Rashaan Salaam won the 1994 Heisman after becoming only the fourth college back to top 2,000 rushing yards in a season. What was his school-record total?",
+    "answers": [
+      "2,055",
+      "2,148",
+      "2,011",
+      "2,103"
+    ],
+    "correctIndex": 0,
+    "explanation": "Salaam's 2,055 yards set Colorado's single-season record, and he was the Buffaloes' only Heisman winner until Travis Hunter in 2024.",
+    "source": "https://en.wikipedia.org/wiki/Rashaan_Salaam"
+  }
+]
