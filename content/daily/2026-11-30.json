@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20261130-01",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 1,
+    "question": "Shedeur Sanders' long slide in the 2025 NFL Draft finally ended in which round?",
+    "answers": [
+      "5th",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cleveland traded up to take the Colorado quarterback 144th overall, the sixth pick of the fifth round, on the draft's final day after he went unpicked through the first four rounds.",
+    "source": "https://www.nfl.com/news/2025-nfl-draft-browns-trade-up-to-select-colorado-qb-shedeur-sanders-with-no-144-overall-pick"
+  },
+  {
+    "id": "d20261130-02",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 1,
+    "question": "To get the No. 1 pick of the 2023 draft from Chicago, Carolina sent the Bears a haul of picks plus which receiver?",
+    "answers": [
+      "D.J. Moore",
+      "Robbie Anderson",
+      "Terrace Marshall Jr.",
+      "Adam Thielen"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Panthers gave up the No. 9 pick, a 2023 second-rounder, their 2024 first and a 2025 second along with Moore, then used the top pick on Bryce Young.",
+    "source": "https://www.nfl.com/news/bears-trading-no-1-overall-pick-to-panthers-for-wr-d-j-moore-four-draft-picks"
+  },
+  {
+    "id": "d20261130-03",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 1,
+    "question": "Jacksonville moved up to No. 2 in the 2025 draft to take Travis Hunter. Which team did it trade with?",
+    "answers": [
+      "Cleveland Browns",
+      "Tennessee Titans",
+      "New York Giants",
+      "New England Patriots"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Jaguars sent the No. 5 pick, picks 36 and 126 and their 2026 first-rounder to Cleveland, getting back two later-round picks along with the No. 2 slot.",
+    "source": "https://www.cbssports.com/nfl/news/nfl-draft-mega-trade-sends-no-2-pick-travis-hunter-to-jaguars-in-deal-with-browns"
+  },
+  {
+    "id": "d20261130-04",
+    "league": "NFL",
+    "category": "signature plays",
+    "difficulty": 2,
+    "question": "On the 'Philly Special' in Super Bowl 52, Jason Kelce snapped the ball directly to a running back, who pitched it to Trey Burton. Who was that back?",
+    "answers": [
+      "Corey Clement",
+      "LeGarrette Blount",
+      "Jay Ajayi",
+      "Wendell Smallwood"
+    ],
+    "correctIndex": 0,
+    "explanation": "The fourth-and-goal call from the New England 1 ended with Burton throwing to Nick Foles for a touchdown just before halftime of the Eagles' 41-33 win.",
+    "source": "https://en.wikipedia.org/wiki/Philly_Special"
+  },
+  {
+    "id": "d20261130-05",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Behind only Randy Moss, which receiver ranked second in the NFL with 16 touchdown catches in 2007?",
+    "answers": [
+      "Braylon Edwards",
+      "Terrell Owens",
+      "T.J. Houshmandzadeh",
+      "Reggie Wayne"
+    ],
+    "correctIndex": 0,
+    "explanation": "Edwards made the Pro Bowl in Cleveland's 10-6 season, one touchdown ahead of Dallas's Terrell Owens with 15.",
+    "source": "https://www.statmuse.com/nfl/ask/nfl-total-touchdown-leaders-2007"
+  },
+  {
+    "id": "d20261130-06",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 2,
+    "question": "Weeks after giving Kirk Cousins a four-year, $180 million deal in 2024, Atlanta stunned the league by drafting which quarterback No. 8 overall?",
+    "answers": [
+      "Michael Penix Jr.",
+      "Bo Nix",
+      "J.J. McCarthy",
+      "Drake Maye"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cousins said he was 'stunned' by the pick; Penix, the 2023 Heisman runner-up from Washington, took over as Atlanta's starter late in his rookie season.",
+    "source": "https://www.cbssports.com/nfl/news/falcons-draft-michael-penix-jr-at-no-8-overall-in-surprise-move-what-this-means-for-kirk-cousins-qb-plans"
+  },
+  {
+    "id": "d20261130-07",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Saquon Barkley led the NFL with 2,005 rushing yards in 2024. Who finished second with 1,921?",
+    "answers": [
+      "Derrick Henry",
+      "Bijan Robinson",
+      "Jahmyr Gibbs",
+      "Jonathan Taylor"
+    ],
+    "correctIndex": 0,
+    "explanation": "Henry's first season in Baltimore, at age 30, also brought 16 rushing touchdowns and earned him a two-year extension.",
+    "source": "https://www.statmuse.com/nfl/ask/derick-henrry-2024"
+  },
+  {
+    "id": "d20261130-08",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 3,
+    "question": "Xavier Gipson's 65-yard overtime punt return beat Buffalo 22-16 on the night Aaron Rodgers tore his Achilles in his Jets debut. The undrafted rookie played college ball at which school?",
+    "answers": [
+      "Stephen F. Austin",
+      "Sam Houston",
+      "Incarnate Word",
+      "Southeastern Louisiana"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gipson made the Jets out of training camp in 2023, and his walk-off return came after Zach Wilson had replaced Rodgers four snaps into the game.",
+    "source": "https://www.espn.com/nfl/recap/_/gameId/401547352"
+  },
+  {
+    "id": "d20261130-09",
+    "league": "NFL",
+    "category": "stat line",
+    "difficulty": 3,
+    "question": "Lamar Jackson threw 41 touchdown passes in 2024. How many interceptions did he throw?",
+    "answers": [
+      "4",
+      "6",
+      "3",
+      "8"
+    ],
+    "correctIndex": 0,
+    "explanation": "No quarterback had ever thrown 40 or more touchdowns with so few interceptions; Jackson also topped 4,000 passing yards and 800 rushing yards.",
+    "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lamar-jacksons-41-touchdown-4-interception-season-is-unprecedented-in-nfl-history"
+  },
+  {
+    "id": "d20261130-10",
+    "league": "NFL",
+    "category": "stat line",
+    "difficulty": 3,
+    "question": "Joe Burrow led the NFL in both passing yards (4,918) and touchdown passes in 2024. How many touchdown passes did he throw?",
+    "answers": [
+      "43",
+      "41",
+      "39",
+      "45"
+    ],
+    "correctIndex": 0,
+    "explanation": "Burrow won Comeback Player of the Year, but the 9-8 Bengals missed the playoffs despite Ja'Marr Chase's receiving triple crown.",
+    "source": "https://www.statmuse.com/nfl/ask/joe-burrow-2024"
+  }
+]
