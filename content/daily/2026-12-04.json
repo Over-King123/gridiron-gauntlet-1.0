@@ -1,0 +1,192 @@
+[
+  {
+    "id": "d20261204-01",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "tags": [
+      "NFC West"
+    ],
+    "question": "Brock Purdy took over San Francisco's offense as a rookie in December 2022 after which 49ers quarterback broke his foot in a 33-17 win over Miami?",
+    "answers": [
+      "Jimmy Garoppolo",
+      "Trey Lance",
+      "Nick Mullens",
+      "Josh Johnson"
+    ],
+    "correctIndex": 0,
+    "explanation": "Garoppolo was hurt on the opening drive and Purdy, the last pick of the 2022 draft, finished the game. Trey Lance, the opening-day starter, had already been lost for the season with an ankle injury.",
+    "source": "https://www.cbssports.com/nfl/news/jimmy-garoppolo-injury-update-49ers-qb-out-for-2022-season-with-broken-foot-rookie-brock-purdy-to-take-over"
+  },
+  {
+    "id": "d20261204-02",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 1,
+    "tags": [
+      "NFC West"
+    ],
+    "question": "Arizona landed DeAndre Hopkins from Houston in a March 2020 trade. Which running back did the Cardinals send to the Texans in the deal?",
+    "answers": [
+      "David Johnson",
+      "Kenyan Drake",
+      "Chase Edmonds",
+      "Carlos Hyde"
+    ],
+    "correctIndex": 0,
+    "explanation": "Arizona also gave up a 2020 second-round pick (No. 40) and a 2021 fourth-rounder, getting Hopkins and a 2020 fourth-round pick back.",
+    "source": "https://www.cbssports.com/nfl/news/texans-trade-deandre-hopkins-to-cardinals-for-david-johnson-deal-also-includes-draft-picks/"
+  },
+  {
+    "id": "d20261204-03",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 1,
+    "tags": [
+      "NFC West"
+    ],
+    "question": "The Rams traded up from No. 15 to No. 1 in April 2016 and used the pick on Jared Goff. Which team did they trade with?",
+    "answers": [
+      "Tennessee Titans",
+      "Cleveland Browns",
+      "Dallas Cowboys",
+      "San Diego Chargers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tennessee collected a haul that included the Rams' first-round picks in 2016 and 2017. It was the first time the No. 1 pick had changed hands since 2001.",
+    "source": "https://www.nfl.com/news/l-a-rams-trade-up-to-acquire-no-1-pick-from-titans-0ap3000000652822"
+  },
+  {
+    "id": "d20261204-04",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "tags": [
+      "NFC West"
+    ],
+    "question": "Which St. Louis Rams receiver led the NFL in receiving yards in both 2000 and 2003?",
+    "answers": [
+      "Torry Holt",
+      "Isaac Bruce",
+      "Az-Zahir Hakim",
+      "Ricky Proehl"
+    ],
+    "correctIndex": 0,
+    "explanation": "Holt, the No. 6 overall pick in 1999, posted 1,635 yards in 2000 and 1,696 in 2003.",
+    "source": "https://en.wikipedia.org/wiki/Torry_Holt"
+  },
+  {
+    "id": "d20261204-05",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 2,
+    "tags": [
+      "NFC West"
+    ],
+    "question": "Arizona acquired Carson Palmer in April 2013 for a sixth-round pick and a conditional selection. Which team traded him to the Cardinals?",
+    "answers": [
+      "Oakland Raiders",
+      "Cincinnati Bengals",
+      "Kansas City Chiefs",
+      "Buffalo Bills"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oakland also sent a seventh-round pick to Arizona. The Raiders had paid a first-round pick and a conditional second-rounder to get Palmer from Cincinnati in 2011.",
+    "source": "https://www.raiders.com/news/raiders-trade-carson-palmer-to-cardinals-9818701"
+  },
+  {
+    "id": "d20261204-06",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 2,
+    "tags": [
+      "NFC West"
+    ],
+    "question": "Seattle took Bobby Wagner in the second round and Russell Wilson in the third in 2012. Whom did the Seahawks draft in the first round, at No. 15 overall?",
+    "answers": [
+      "Bruce Irvin",
+      "Chandler Jones",
+      "Melvin Ingram",
+      "Whitney Mercilus"
+    ],
+    "correctIndex": 0,
+    "explanation": "Irvin, a pass rusher from West Virginia, was widely viewed as a reach at the time but went on to win a ring with Seattle in Super Bowl 48.",
+    "source": "https://www.nfl.com/news/seahawks-sign-first-round-pick-de-bruce-irvin-09000d5d828ed998"
+  },
+  {
+    "id": "d20261204-07",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 2,
+    "tags": [
+      "NFC West"
+    ],
+    "question": "Seattle acquired Matt Hasselbeck in March 2001, and he went on to lead the Seahawks to their first Super Bowl. Which team traded him to Seattle?",
+    "answers": [
+      "Green Bay Packers",
+      "Philadelphia Eagles",
+      "Kansas City Chiefs",
+      "Minnesota Vikings"
+    ],
+    "correctIndex": 0,
+    "explanation": "Seattle swapped first-round spots with Green Bay and added a third-round pick to get him from behind starter Brett Favre.",
+    "source": "https://seahawks.com/news/on-this-date-matt-hasselbeck-acquired-in-trade-with-packers-153112"
+  },
+  {
+    "id": "d20261204-08",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 3,
+    "tags": [
+      "NFC West"
+    ],
+    "question": "San Francisco had no first-round pick in 2022, the draft in which it took Brock Purdy last overall. Whom did the 49ers select with their first pick, No. 61?",
+    "answers": [
+      "Drake Jackson",
+      "Tyrion Davis-Price",
+      "Danny Gray",
+      "Spencer Burford"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jackson, a USC pass rusher, went in the second round. The 49ers then took Davis-Price and Gray in the third round and Burford in the fourth.",
+    "source": "https://www.49ers.com/news/full-list-of-san-francisco-49ers-2022-nfl-draft-picks"
+  },
+  {
+    "id": "d20261204-09",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 3,
+    "tags": [
+      "NFC West"
+    ],
+    "question": "St. Louis took Auburn tackle Greg Robinson No. 2 overall in 2014 with a pick from the Robert Griffin III trade. At what overall pick did the Rams take Aaron Donald later that first round?",
+    "answers": [
+      "13th",
+      "10th",
+      "15th",
+      "19th"
+    ],
+    "correctIndex": 0,
+    "explanation": "Robinson was the final piece of the RG3 deal with Washington, while Donald, from Pittsburgh, became a three-time Defensive Player of the Year.",
+    "source": "https://www.nfl.com/news/greg-robinson-aaron-donald-drafted-by-st-louis-rams-0ap2000000348031"
+  },
+  {
+    "id": "d20261204-10",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 3,
+    "tags": [
+      "NFC West"
+    ],
+    "question": "Arizona beat Philadelphia 32-25 in the January 2009 NFC Championship Game to reach its first Super Bowl. Who caught Kurt Warner's 8-yard go-ahead touchdown pass in the fourth quarter?",
+    "answers": [
+      "Tim Hightower",
+      "Larry Fitzgerald",
+      "Anquan Boldin",
+      "Steve Breaston"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hightower scored on a screen pass on third-and-goal, putting the Cardinals ahead with less than three minutes to play.",
+    "source": "https://www.azcardinals.com/history/nfc-championship-10-year-anniversary"
+  }
+]
