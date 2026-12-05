@@ -1,0 +1,112 @@
+[
+  {
+    "id": "d20261205-01",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 1,
+    "question": "With Bo Nix injured in the divisional round, which quarterback started for Denver in its 10-7 loss to New England in the snowy January 2026 AFC Championship Game?",
+    "answers": ["Jarrett Stidham", "Sam Ehlinger", "Zach Wilson", "Drew Lock"],
+    "correctIndex": 0,
+    "explanation": "Stidham, a former Patriots draft pick, threw a 6-yard touchdown to Courtland Sutton on the opening possession, but Denver never scored again as Drake Maye's Patriots reached Super Bowl 60.",
+    "source": "https://www.pro-football-reference.com/boxscores/202601250den.htm"
+  },
+  {
+    "id": "d20261205-02",
+    "league": "FBS",
+    "category": "players and careers",
+    "difficulty": 1,
+    "question": "Before powering Arizona State to the 2024 Big 12 title and a College Football Playoff berth, running back Cam Skattebo began his college career at which FCS school?",
+    "answers": ["Sacramento State", "Montana State", "UC Davis", "Eastern Washington"],
+    "correctIndex": 0,
+    "explanation": "Skattebo played two seasons for the Hornets before transferring to Arizona State in December 2022, then ran for more than 1,700 yards in his final college season.",
+    "source": "https://www.on3.com/transfer-portal/news/arizona-state-lands-transfer-commitment-from-sacramento-state-running-back-cameron-skattebo"
+  },
+  {
+    "id": "d20261205-03",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 1,
+    "question": "During Super Bowl 59, Saquon Barkley broke the record for most rushing yards in a single season including the playoffs. Whose mark of 2,476 yards did he pass?",
+    "answers": ["Terrell Davis", "Eric Dickerson", "Adrian Peterson", "Jamal Lewis"],
+    "correctIndex": 0,
+    "explanation": "Davis set the mark in Denver's 1998 title season, with 2,008 regular-season yards and 468 more in the playoffs. Barkley passed it with a 2-yard carry late in the second quarter against Kansas City.",
+    "source": "https://global.espn.com/nfl/story/_/id/43771293/saquon-barkley-sets-mark-most-rush-yards-single-season-including-playoffs"
+  },
+  {
+    "id": "d20261205-04",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Fernando Mendoza won the 2025 Heisman Trophy and Vanderbilt's Diego Pavia finished second. Who finished third in the voting?",
+    "answers": ["Jeremiyah Love", "Julian Sayin", "Jacob Rodriguez", "Jeremiah Smith"],
+    "correctIndex": 0,
+    "explanation": "Notre Dame's Love drew 719 points, ahead of Ohio State's Sayin in fourth and Texas Tech linebacker Rodriguez in fifth. Arizona made Love the No. 3 overall pick in the 2026 draft.",
+    "source": "https://www.si.com/college-football/2025-heisman-trophy-full-voting-results-revealed"
+  },
+  {
+    "id": "d20261205-05",
+    "league": "FBS",
+    "category": "players and careers",
+    "difficulty": 2,
+    "question": "Trinidad Chambliss, a Division II transfer from Ferris State, made his first Ole Miss start against Arkansas in September 2025 in place of which injured quarterback?",
+    "answers": ["Austin Simmons", "Jaxson Dart", "Spencer Sanders", "Walker Howard"],
+    "correctIndex": 0,
+    "explanation": "Chambliss led a 41-35 win over the Razorbacks in that surprise start, kept the job, and took the Rebels to the CFP semifinals, beating Georgia 39-34 in the Sugar Bowl along the way.",
+    "source": "https://www.foxsports.com/articles/cfb/backup-qb-trinidad-chambliss-shines-in-surprise-start-as-no-17-ole-miss-outlasts-arkansas-4135"
+  },
+  {
+    "id": "d20261205-06",
+    "league": "NFL",
+    "category": "draft",
+    "difficulty": 2,
+    "question": "The Jets drafted Texas Tech edge rusher David Bailey No. 2 overall in 2026. Where did Bailey play his first three college seasons before transferring to Lubbock?",
+    "answers": ["Stanford", "Oregon State", "Washington State", "California"],
+    "correctIndex": 0,
+    "explanation": "Bailey moved from Stanford to Texas Tech for 2025 and tied for the FBS lead with 14.5 sacks as the Red Raiders won the Big 12.",
+    "source": "https://www.nfl.com/news/david-bailey-jets-no-2-overall-pick-2026-nfl-draft"
+  },
+  {
+    "id": "d20261205-07",
+    "league": "NFL",
+    "category": "draft",
+    "difficulty": 2,
+    "question": "Who was the first wide receiver selected in the 2026 NFL Draft?",
+    "answers": ["Carnell Tate", "Jordyn Tyson", "Makai Lemon", "KC Concepcion"],
+    "correctIndex": 0,
+    "explanation": "Tennessee took Ohio State's Tate at No. 4. Arizona State's Tyson followed at No. 8 to New Orleans, and USC's Lemon went No. 20 to Philadelphia.",
+    "source": "https://www.nfl.com/news/2026-nfl-draft-titans-select-ohio-state-wr-carnell-tate-with-no-4-overall-pick"
+  },
+  {
+    "id": "d20261205-08",
+    "league": "FBS",
+    "category": "big moments",
+    "difficulty": 3,
+    "question": "Miami took a 14-0 lead over defending champion Ohio State in the December 2025 Cotton Bowl quarterfinal when a defender jumped a Julian Sayin screen pass and returned it 72 yards for a touchdown. Who was it?",
+    "answers": ["Keionte Scott", "Jakobe Thomas", "Zechariah Poyser", "Bryce Fitzgerald"],
+    "correctIndex": 0,
+    "explanation": "Scott's pick-six came just 1:42 after Carson Beck's touchdown pass to Mark Fletcher Jr., and the Hurricanes held on 24-14 on the way to the national title game.",
+    "source": "https://www.cbssports.com/college-football/news/miami-beats-defending-national-champ-ohio-state-24-14-in-the-cfp-quarterfinal-at-cotton-bowl"
+  },
+  {
+    "id": "d20261205-09",
+    "league": "FBS",
+    "category": "big moments",
+    "difficulty": 3,
+    "question": "Indiana's 56-22 Peach Bowl rout of Oregon in January 2026 started with a pick-six on the Ducks' very first offensive play. Which Hoosier returned Dante Moore's pass 25 yards for the score?",
+    "answers": ["D'Angelo Ponds", "Jamari Sharpe", "Louis Moore", "Amare Ferrell"],
+    "correctIndex": 0,
+    "explanation": "Ponds jumped a throw intended for Malik Benson just 11 seconds into the semifinal, and Indiana went on to finish 16-0 by beating Miami for the national title.",
+    "source": "https://www.cbssports.com/college-football/news/pick-six-indiana-oregon-cfp-semifinals-dangelo-ponds/"
+  },
+  {
+    "id": "d20261205-10",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Jaxon Smith-Njigba led the NFL with 1,793 receiving yards in 2025, the most ever in a season by a former Ohio State player. Whose 1,725-yard season did he pass?",
+    "answers": ["Michael Thomas", "Cris Carter", "Terry McLaurin", "Garrett Wilson"],
+    "correctIndex": 0,
+    "explanation": "Thomas posted 1,725 yards for New Orleans in 2019, the year he set the single-season receptions record. Smith-Njigba edged the Rams' Puka Nacua for the 2025 receiving title.",
+    "source": "https://www.elevenwarriors.com/ohio-state-football/2026/01/160919/former-ohio-state-wide-receiver-jaxon-smith-njigba-wins-nfl-s-receiving-crown-for-2025-season"
+  }
+]
