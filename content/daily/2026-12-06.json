@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20261206-01",
+    "league": "NFL",
+    "category": "awards",
+    "difficulty": 1,
+    "question": "Steve Smith shared the 2005 AP Comeback Player of the Year award with which Patriots linebacker, who returned that season after suffering a stroke in February?",
+    "answers": [
+      "Tedy Bruschi",
+      "Mike Vrabel",
+      "Willie McGinest",
+      "Roman Phifer"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bruschi and Smith each drew 18 of the 50 votes. Bruschi's mild stroke came days after his first Pro Bowl and 10 days after New England won its third Super Bowl in four years.",
+    "source": "https://www.patriots.com/news/smith-bruschi-tie-for-comeback-award-93906"
+  },
+  {
+    "id": "d20261206-02",
+    "league": "FBS",
+    "category": "big moments",
+    "difficulty": 1,
+    "question": "P.J. Fleck's Western Michigan Broncos entered the January 2017 Cotton Bowl at 13-0. Which team handed them their only loss of the season?",
+    "answers": [
+      "Wisconsin",
+      "Penn State",
+      "Ohio State",
+      "Iowa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wisconsin won 24-16, with tight end Troy Fumagalli named offensive MVP. The Broncos' Corey Davis finished that season as the FBS career leader in receiving yards.",
+    "source": "https://www.espn.com/college-football/recap/_/gameId/400876110"
+  },
+  {
+    "id": "d20261206-03",
+    "league": "NFL",
+    "category": "draft",
+    "difficulty": 1,
+    "question": "Jimmy Graham played four seasons of basketball at Miami and just one of football before the 2010 NFL Draft. In which round did New Orleans select him?",
+    "answers": [
+      "3rd",
+      "2nd",
+      "5th",
+      "7th"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Saints took Graham 95th overall after his lone football season with the Hurricanes in 2009, betting on a tight end with only a year of college football experience.",
+    "source": "https://en.wikipedia.org/wiki/Jimmy_Graham"
+  },
+  {
+    "id": "d20261206-04",
+    "league": "NFL",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Matt Ryan was the 2008 AP Offensive Rookie of the Year. Which No. 10 overall pick won the defensive award with 49 of the 50 votes?",
+    "answers": [
+      "Jerod Mayo",
+      "Keith Rivers",
+      "Curtis Lofton",
+      "Chris Long"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Patriots linebacker led New England in tackles as a rookie. The only other defensive rookie to get a vote was Bengals linebacker Keith Rivers.",
+    "source": "https://www.patriots.com/news/pats-lb-mayo-named-top-defensive-rookie-104906"
+  },
+  {
+    "id": "d20261206-05",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Cam Newton threw for 4,051 yards in 2011, an NFL rookie record at the time. Whose rookie mark of 3,739 passing yards did he break?",
+    "answers": [
+      "Peyton Manning",
+      "Matt Ryan",
+      "Sam Bradford",
+      "Joe Flacco"
+    ],
+    "correctIndex": 0,
+    "explanation": "Manning set the mark with the 1998 Colts, and Newton passed it against Tampa Bay on Christmas Eve. Newton also ran for 14 touchdowns that year, a single-season record for a quarterback.",
+    "source": "https://profootballtalk.nbcsports.com/2011/12/24/cam-newton-sets-rookie-passing-mark/"
+  },
+  {
+    "id": "d20261206-06",
+    "league": "FBS",
+    "category": "big moments",
+    "difficulty": 2,
+    "question": "Tom Herman's first Houston team finished 13-1 by beating Florida State 38-24 in the December 2015 Peach Bowl. Which Cougars quarterback was named offensive MVP?",
+    "answers": [
+      "Greg Ward Jr.",
+      "Kyle Postma",
+      "John O'Korn",
+      "D'Eriq King"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ward threw for 238 yards and accounted for three touchdowns. On defense, safety Trevon Stewart and cornerback William Jackson III each intercepted two passes.",
+    "source": "https://www.ksl.com/article/37965655"
+  },
+  {
+    "id": "d20261206-07",
+    "league": "FBS",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Navy quarterback Malcolm Perry ran for 2,017 yards in 2019 but finished second in the FBS rushing race. Who topped the nation with 2,094?",
+    "answers": [
+      "Chuba Hubbard",
+      "J.K. Dobbins",
+      "Jonathan Taylor",
+      "AJ Dillon"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Canadian-born Oklahoma State back edged Perry, while Ohio State's Dobbins and Wisconsin's Taylor tied for third with 2,003 yards each.",
+    "source": "https://cfbstats.com/2019/leader/national/player/split01/category01/sort01.html"
+  },
+  {
+    "id": "d20261206-08",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 3,
+    "question": "Before signing with Miami in January 2009, Cameron Wake was twice named the CFL's Most Outstanding Defensive Player with which team?",
+    "answers": [
+      "BC Lions",
+      "Calgary Stampeders",
+      "Montreal Alouettes",
+      "Saskatchewan Roughriders"
+    ],
+    "correctIndex": 0,
+    "explanation": "The former Penn State linebacker, who had a brief stint with the Giants, piled up 39 sacks in two seasons with the Lions and was also the CFL's top rookie in 2007.",
+    "source": "https://www.nfl.com/_amp/dolphins-sign-two-time-winner-of-cfl-s-top-defensive-player-awa-09000d5d80e3a286"
+  },
+  {
+    "id": "d20261206-09",
+    "league": "FBS",
+    "category": "big moments",
+    "difficulty": 3,
+    "question": "Tulane stunned USC 46-45 in the January 2023 Cotton Bowl on a 6-yard touchdown pass from Michael Pratt with 9 seconds left. Which true freshman made the catch?",
+    "answers": [
+      "Alex Bauman",
+      "Jha'Quan Jackson",
+      "Shae Wyatt",
+      "Duece Watts"
+    ],
+    "correctIndex": 0,
+    "explanation": "The tight end's grab was first ruled incomplete before replay confirmed it. Tulane scored 16 points in the final 4:07, including a safety, to overcome Caleb Williams' Cotton Bowl-record five touchdown passes.",
+    "source": "https://www.espn.com/college-football/story/_/id/35367280/tulane-scores-16-final-4-minutes-stuns-usc-cotton-bowl"
+  },
+  {
+    "id": "d20261206-10",
+    "league": "FBS",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Who led FBS in receiving yards in 2018 with 1,698?",
+    "answers": [
+      "Andy Isabella",
+      "Tylan Wallace",
+      "Jerry Jeudy",
+      "Rondale Moore"
+    ],
+    "correctIndex": 0,
+    "explanation": "The UMass receiver averaged 141.5 yards a game, became a consensus All-American and went 62nd overall to Arizona in the 2019 draft.",
+    "source": "https://umassathletics.com/news/2018/12/13/Isabella-Recognized-As-Consensus-All-American"
+  }
+]
