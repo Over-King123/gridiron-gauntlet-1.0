@@ -1,0 +1,112 @@
+[
+  {
+    "id": "d20261207-01",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Peyton Manning passed Brett Favre's career record of 508 touchdown passes with No. 509 against San Francisco in October 2014. Who caught it?",
+    "answers": ["Demaryius Thomas", "Emmanuel Sanders", "Julius Thomas", "Wes Welker"],
+    "correctIndex": 0,
+    "explanation": "Thomas caught the 8-yarder in the second quarter on Sunday Night Football, and Denver's 42-17 rout of the 49ers let Manning sit out the entire fourth quarter.",
+    "source": "https://www.cbssports.com/nfl/news/peyton-manning-breaks-brett-favres-touchdown-record-with-no-509"
+  },
+  {
+    "id": "d20261207-02",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 1,
+    "question": "With the January 2023 AFC Championship Game tied 20-20 in the final seconds, which Bengals defender was flagged for a late hit that shoved Patrick Mahomes out of bounds and set up Kansas City's winning score?",
+    "answers": ["Joseph Ossai", "Trey Hendrickson", "Sam Hubbard", "B.J. Hill"],
+    "correctIndex": 0,
+    "explanation": "The 15-yard unnecessary roughness penalty pushed the Chiefs into easy range for the game-winner in a 23-20 victory that sent Kansas City to Super Bowl 57.",
+    "source": "https://www.si.com/nfl/2023/01/30/bengals-de-joseph-ossai-details-late-hit-penalty-patrick-mahomes"
+  },
+  {
+    "id": "d20261207-03",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 1,
+    "question": "San Francisco's first touchdown of Super Bowl 58 came on a trick play, a 21-yard pass to Christian McCaffrey. Which 49er threw it?",
+    "answers": ["Jauan Jennings", "Deebo Samuel", "Brandon Aiyuk", "Kyle Juszczyk"],
+    "correctIndex": 0,
+    "explanation": "Jennings also caught a touchdown from Brock Purdy later in the game, joining Nick Foles as the only players to both throw and catch a touchdown in a Super Bowl.",
+    "source": "https://www.cbssports.com/nfl/news/49ers-jauan-jennings-joins-nick-foles-as-the-only-players-to-do-this-in-a-super-bowl-game"
+  },
+  {
+    "id": "d20261207-04",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 2,
+    "question": "Two days after the Rams claimed him off waivers in December 2022, Baker Mayfield led a 98-yard drive to beat the Raiders 17-16. Who caught his 23-yard game-winning touchdown with 10 seconds left?",
+    "answers": ["Van Jefferson", "Tutu Atwell", "Ben Skowronek", "Tyler Higbee"],
+    "correctIndex": 0,
+    "explanation": "Mayfield had been a Panther as recently as that Monday, and on Thursday Night Football he took over for starter John Wolford after the opening series.",
+    "source": "https://www.espn.com/nfl/recap/_/gameId/401437888"
+  },
+  {
+    "id": "d20261207-05",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Raiders tight end Brock Bowers broke the NFL rookie record for catches by a tight end in December 2024. Whose mark of 86, set just one season earlier, did he pass?",
+    "answers": ["Sam LaPorta", "Kyle Pitts", "Dalton Kincaid", "Trey McBride"],
+    "correctIndex": 0,
+    "explanation": "Bowers set the record against Tampa Bay and finished his rookie year with 112 catches for 1,194 yards.",
+    "source": "https://raiders.com/news/brock-bowers-sets-nfl-rookie-tight-end-record-for-most-receptions"
+  },
+  {
+    "id": "d20261207-06",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 2,
+    "question": "Along with Drew Lock, defensive lineman Shelby Harris and a stack of draft picks, which tight end did Seattle receive from Denver in the March 2022 Russell Wilson trade?",
+    "answers": ["Noah Fant", "Albert Okwuegbunam", "Gerald Everett", "Will Dissly"],
+    "correctIndex": 0,
+    "explanation": "Fant, Denver's 2019 first-round pick, came to Seattle with Lock, Harris, two first-round picks, two second-rounders and a fifth.",
+    "source": "https://www.seahawks.com/news/seahawks-trade-russell-wilson-to-the-denver-broncos"
+  },
+  {
+    "id": "d20261207-07",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 2,
+    "question": "After taking Abdul Carter at No. 3, the Giants traded back into the first round of the 2025 draft to select Jaxson Dart at No. 25. Which team did they trade with?",
+    "answers": ["Houston Texans", "Los Angeles Rams", "Baltimore Ravens", "Detroit Lions"],
+    "correctIndex": 0,
+    "explanation": "New York sent Houston picks 34 and 99 plus a 2026 third-rounder, and Dart became the second quarterback taken after No. 1 pick Cam Ward.",
+    "source": "https://www.nfl.com/news/giants-select-ole-miss-qb-jaxson-dart-after-trading-back-into-first-round-for-no-25-pick"
+  },
+  {
+    "id": "d20261207-08",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 3,
+    "question": "Stephon Gilmore's fourth-quarter interception at the Patriots' 4-yard line stopped the Rams' best drive of Super Bowl 53. Whom was Jared Goff targeting?",
+    "answers": ["Brandin Cooks", "Robert Woods", "Josh Reynolds", "Gerald Everett"],
+    "correctIndex": 0,
+    "explanation": "Goff lofted the ball down the right sideline for Cooks, a former Patriot, minutes after Sony Michel's touchdown had put New England up 10-3; the Patriots went on to win 13-3.",
+    "source": "https://www.nfl.com/news/stephon-gilmore-makes-clutch-pick-in-super-bowl-win-0ap3000001016251"
+  },
+  {
+    "id": "d20261207-09",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 3,
+    "question": "In the third quarter of Super Bowl 58, a Kansas City punt bounced off the foot of which 49ers cornerback, leading to a turnover that set up the Chiefs' first lead?",
+    "answers": ["Darrell Luter Jr.", "Deommodore Lenoir", "Charvarius Ward", "Ambry Thomas"],
+    "correctIndex": 0,
+    "explanation": "Ray-Ray McCloud tried to scoop up the loose ball, but Chiefs cornerback Jaylen Watson recovered at the San Francisco 16, and Kansas City scored on the next play to go up 13-10.",
+    "source": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/ray-ray-mccloud-darrel-luter/1702734/"
+  },
+  {
+    "id": "d20261207-10",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Ja'Marr Chase set the NFL single-game rookie receiving record against Kansas City on Jan. 2, 2022. How many yards did he have?",
+    "answers": ["266", "255", "248", "279"],
+    "correctIndex": 0,
+    "explanation": "Chase caught 11 passes for three touchdowns in the 34-31 win that clinched the AFC North, breaking Jerry Butler's rookie mark of 255 yards set against the Jets in 1979.",
+    "source": "https://www.si.com/nfl/2022/01/02/jamarr-chase-breaks-single-game-rookie-receiving-record"
+  }
+]
