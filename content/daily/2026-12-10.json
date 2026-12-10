@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20261210-01",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 1,
+    "question": "The Baltimore Ravens' first-ever draft, in 1996, produced two Hall of Famers in the first round. Ray Lewis came at No. 26. Who did they take at No. 4?",
+    "answers": [
+      "Jonathan Ogden",
+      "Kevin Hardy",
+      "Simeon Rice",
+      "Willie Anderson"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ozzie Newsome took the UCLA left tackle with the franchise's first pick. Jacksonville took Kevin Hardy at No. 2 and Arizona took Simeon Rice at No. 3, after the Jets opened the draft with Keyshawn Johnson.",
+    "source": "https://www.profootballhof.com/football-history/nfl-draft-history/1990/1996"
+  },
+  {
+    "id": "d20261210-02",
+    "league": "FBS",
+    "category": "championships",
+    "difficulty": 1,
+    "question": "Alabama routed Notre Dame 42-14 in the January 2013 BCS title game. Which Crimson Tide player was named the game's offensive MVP?",
+    "answers": [
+      "Eddie Lacy",
+      "T.J. Yeldon",
+      "AJ McCarron",
+      "Amari Cooper"
+    ],
+    "correctIndex": 0,
+    "explanation": "The running back ran 20 times for 140 yards and a touchdown and caught an 11-yard touchdown pass from McCarron. Linebacker C.J. Mosley was the defensive MVP.",
+    "source": "https://en.wikipedia.org/wiki/2013_BCS_National_Championship_Game"
+  },
+  {
+    "id": "d20261210-03",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 1,
+    "question": "Penn State teammates went 1-2 in the 2000 NFL Draft. LaVar Arrington went second to Washington. Which Nittany Lion did Cleveland take first overall?",
+    "answers": [
+      "Courtney Brown",
+      "Brandon Short",
+      "Corey Simon",
+      "Chris Samuels"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cleveland took the defensive end ahead of Arrington, a year after using the No. 1 pick in 1999 on quarterback Tim Couch. It was the first time Penn State teammates went first and second in the same draft.",
+    "source": "https://blackhistory.psu.edu/timeline/courtney_brown_and_lavar_arrington_are_drafted_by_the_nfl.html"
+  },
+  {
+    "id": "d20261210-04",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "Which Alabama defensive lineman knocked Colt McCoy out of the January 2010 BCS title game on Texas's fifth offensive play, then returned a shovel-pass interception 28 yards for a touchdown just before halftime?",
+    "answers": [
+      "Marcell Dareus",
+      "Terrence Cody",
+      "Rolando McClain",
+      "Courtney Upshaw"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dareus picked off freshman backup Garrett Gilbert's shovel pass to give Alabama a 24-6 halftime lead on the way to a 37-21 win. He went No. 3 overall to Buffalo in the 2011 draft.",
+    "source": "https://www.foxsports.com/stories/college-football/no-1-alabama-37-no-2-texas-21"
+  },
+  {
+    "id": "d20261210-05",
+    "league": "FBS",
+    "category": "iconic games",
+    "difficulty": 2,
+    "question": "No. 2 Texas won 25-22 at No. 4 Ohio State in September 2005 when Vince Young threw a 24-yard touchdown with 2:37 left. Which sophomore receiver caught it for his first career touchdown?",
+    "answers": [
+      "Limas Sweed",
+      "Billy Pittman",
+      "David Thomas",
+      "Jamaal Charles"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sweed beat his man down the sideline and held on through the replay review. Billy Pittman led Texas with 130 receiving yards that night.",
+    "source": "https://ohiostatebuckeyes.com/ohio-state-defeated-by-texas-25-22-2"
+  },
+  {
+    "id": "d20261210-06",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Drew Brees broke Dan Marino's 1984 single-season record of 5,084 passing yards in 2011. Which other quarterback also passed Marino's old mark that season?",
+    "answers": [
+      "Tom Brady",
+      "Matthew Stafford",
+      "Aaron Rodgers",
+      "Eli Manning"
+    ],
+    "correctIndex": 0,
+    "explanation": "Brady threw for 5,235 yards to Brees's 5,476. Stafford also topped 5,000 with 5,038 yards but fell 46 short of Marino.",
+    "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/drew-brees-tom-brady-matthew-stafford-all-top-5000-yards"
+  },
+  {
+    "id": "d20261210-07",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "Playing under interim coach Bill Stewart after Rich Rodriguez left for Michigan, West Virginia beat Oklahoma 48-28 in the January 2008 Fiesta Bowl. Which Mountaineer fullback broke a 57-yard touchdown run?",
+    "answers": [
+      "Owen Schmitt",
+      "Noel Devine",
+      "Steve Slaton",
+      "Darius Reynaud"
+    ],
+    "correctIndex": 0,
+    "explanation": "Schmitt's second-quarter run helped build the lead, and freshman Noel Devine later added touchdown runs of 17 and 65 yards. Pat White threw for 176 yards and two scores.",
+    "source": "https://www.upi.com/Sports_News/2008/01/03/COL-FB-West-Virginia-48-Oklahoma-28/88941199338780/?sl=3"
+  },
+  {
+    "id": "d20261210-08",
+    "league": "FBS",
+    "category": "iconic games",
+    "difficulty": 3,
+    "question": "With three seconds left in the Irish's famous 31-24 upset of the top-ranked Seminoles in 1993, Charlie Ward rolled out from the 14 and threw one last pass. Which Notre Dame cornerback batted it down?",
+    "answers": [
+      "Shawn Wooden",
+      "Bobby Taylor",
+      "Jeff Burris",
+      "Pete Bercich"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ward needed a touchdown to tie, and Wooden got a hand on it to end the 'Game of the Century.' Notre Dame lost to Boston College the next week, and Florida State went on to win the national title.",
+    "source": "https://en.wikipedia.org/wiki/1993_Florida_State_vs._Notre_Dame_football_game"
+  },
+  {
+    "id": "d20261210-09",
+    "league": "NFL",
+    "category": "stat line",
+    "difficulty": 3,
+    "question": "Kurt Warner set a Super Bowl passing record in St. Louis's 23-16 win over Tennessee in Super Bowl 34. How many yards did he throw for?",
+    "answers": [
+      "414",
+      "377",
+      "365",
+      "398"
+    ],
+    "correctIndex": 0,
+    "explanation": "Warner topped 350 yards in all three of his Super Bowls: 414 in Super Bowl 34, 365 in Super Bowl 36 and 377 for Arizona in Super Bowl 43.",
+    "source": "https://en.wikipedia.org/wiki/Kurt_Warner"
+  },
+  {
+    "id": "d20261210-10",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Randy Moss led the NFL in touchdown catches as a Minnesota rookie in 1998, setting a rookie record. How many did he have?",
+    "answers": [
+      "17",
+      "14",
+      "15",
+      "19"
+    ],
+    "correctIndex": 0,
+    "explanation": "Moss caught 69 passes for 1,313 yards for a 15-1 Vikings team that set a then-NFL scoring record.",
+    "source": "https://en.wikipedia.org/wiki/Randy_Moss"
+  }
+]
