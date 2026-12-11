@@ -1,0 +1,122 @@
+[
+  {
+    "id": "d20261211-01",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "tags": ["AFC East"],
+    "question": "Josh Allen made his NFL debut in relief during Buffalo's 47-3 loss at Baltimore in the 2018 opener. Which Bills starter did he replace?",
+    "answers": ["Nathan Peterman", "AJ McCarron", "Tyrod Taylor", "Derek Anderson"],
+    "correctIndex": 0,
+    "explanation": "Peterman completed just 5 of 18 passes for 24 yards with two interceptions before he was pulled. Lamar Jackson also made his NFL debut for the Ravens that day.",
+    "source": "https://www.si.com/nfl/2018/09/09/bills-bench-nathan-peterman-josh-allen-ravens-week-1"
+  },
+  {
+    "id": "d20261211-02",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "tags": ["AFC East"],
+    "question": "Miami was 3-3 in October 2020 when Brian Flores named rookie Tua Tagovailoa the starter coming out of the bye. Which veteran quarterback lost the job?",
+    "answers": ["Ryan Fitzpatrick", "Josh Rosen", "Brock Osweiler", "Jay Cutler"],
+    "correctIndex": 0,
+    "explanation": "Fitzpatrick moved to backup, and Tagovailoa won his first start against the Rams in Week 8.",
+    "source": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tua-tagovailoa-to-start-for-dolphins"
+  },
+  {
+    "id": "d20261211-03",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 1,
+    "tags": ["AFC East"],
+    "question": "Which Jets rookie running back broke a 53-yard touchdown run in the fourth quarter to seal a 17-14 upset at San Diego in the January 2010 divisional round?",
+    "answers": ["Shonn Greene", "Thomas Jones", "Leon Washington", "Darren Sproles"],
+    "correctIndex": 0,
+    "explanation": "Greene, taken with the first pick of the third round out of Iowa in 2009, scored a few minutes after Mark Sanchez's 2-yard touchdown pass to Dustin Keller put New York ahead.",
+    "source": "https://www.pro-football-reference.com/boxscores/201001170sdg.htm"
+  },
+  {
+    "id": "d20261211-04",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 2,
+    "tags": ["AFC East"],
+    "question": "Which Ohio State defensive end did the Jets draft No. 6 overall in 2008, only for him to finish his NFL career without a single sack?",
+    "answers": ["Vernon Gholston", "Derrick Harvey", "Chris Long", "Sedrick Ellis"],
+    "correctIndex": 0,
+    "explanation": "The Jets cut Gholston after three seasons. Two picks later Jacksonville took Florida's Derrick Harvey, and New England took Jerod Mayo at No. 10.",
+    "source": "https://www.profootballhof.com/football-history/nfl-draft-history/2010/2008"
+  },
+  {
+    "id": "d20261211-05",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 2,
+    "tags": ["AFC East"],
+    "question": "The Deflategate investigation traced back to a second-quarter interception of Tom Brady in the January 2015 AFC Championship Game. Which Colts linebacker made it?",
+    "answers": ["D'Qwell Jackson", "Jerrell Freeman", "Erik Walden", "Robert Mathis"],
+    "correctIndex": 0,
+    "explanation": "Jackson handed the ball to Indianapolis equipment staff to keep as a souvenir, and the NFL's probe into underinflated footballs grew from there. New England won the game 45-7.",
+    "source": "https://www.espn.com/nfl/story/_/id/12213533/dqwell-jackson-indianapolis-colts-says-one-noticed-ball-was-inflated"
+  },
+  {
+    "id": "d20261211-06",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 2,
+    "tags": ["AFC East"],
+    "question": "Which Patriots cornerback intercepted Peyton Manning three times in New England's 24-14 win over Indianapolis in the January 2004 AFC Championship Game?",
+    "answers": ["Ty Law", "Tyrone Poole", "Rodney Harrison", "Eugene Wilson"],
+    "correctIndex": 0,
+    "explanation": "Rodney Harrison added a fourth interception of Manning at Foxborough. The game gave Law seven career interceptions of Manning in 10 games against him.",
+    "source": "https://patriots.com/news/ne-ind-post-game-notes-173351"
+  },
+  {
+    "id": "d20261211-07",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 2,
+    "tags": ["AFC East"],
+    "question": "Miami linebacker Zach Thomas, a seven-time Pro Bowler, came out of Texas Tech in 1996. In which round did the Dolphins draft him?",
+    "answers": ["5th", "3rd", "4th", "7th"],
+    "correctIndex": 0,
+    "explanation": "Thomas went 154th overall and was enshrined in the Pro Football Hall of Fame with the Class of 2023.",
+    "source": "https://en.wikipedia.org/wiki/Zach_Thomas"
+  },
+  {
+    "id": "d20261211-08",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 3,
+    "tags": ["AFC East"],
+    "question": "Buffalo's only touchdown in its 10-7 win over Denver in the January 1992 AFC Championship Game was an 11-yard interception return off John Elway. Which Bills linebacker scored it?",
+    "answers": ["Carlton Bailey", "Cornelius Bennett", "Darryl Talley", "Shane Conlan"],
+    "correctIndex": 0,
+    "explanation": "Bailey's third-quarter return sent Buffalo to its second straight Super Bowl. Denver's only touchdown came on a 3-yard fourth-quarter run by backup quarterback Gary Kubiak.",
+    "source": "https://www.pro-football-reference.com/boxscores/199201120buf.htm"
+  },
+  {
+    "id": "d20261211-09",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 3,
+    "tags": ["AFC East"],
+    "question": "Before Buffalo signed him in 2006, Fred Jackson ran the ball for the indoor Sioux City Bandits. Which Division III program produced the future Bills 1,000-yard rusher?",
+    "answers": ["Coe College", "Mount Union", "Wartburg College", "Wisconsin-Whitewater"],
+    "correctIndex": 0,
+    "explanation": "Jackson played for the Coe Kohawks in Cedar Rapids, Iowa, from 1999 to 2002, and the Bills allocated him to NFL Europe's Rhein Fire before he made their roster.",
+    "source": "https://en.wikipedia.org/wiki/Fred_Jackson_(running_back)"
+  },
+  {
+    "id": "d20261211-10",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 3,
+    "tags": ["AFC East"],
+    "question": "When New England declined to match the Jets' restricted free-agent offer sheet for Curtis Martin in March 1998, what did the Patriots receive as compensation?",
+    "answers": ["First- and third-round picks", "Two first-round picks", "First- and second-round picks", "A first-round pick only"],
+    "correctIndex": 0,
+    "explanation": "Bill Parcells, Martin's former Patriots coach, built the six-year, $36 million offer sheet with a 'poison pill' clause that made matching it costly for New England.",
+    "source": "https://en.wikipedia.org/wiki/Curtis_Martin"
+  }
+]
