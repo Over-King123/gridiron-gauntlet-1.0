@@ -1,0 +1,112 @@
+[
+  {
+    "id": "d20261212-01",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "question": "Patrick Mahomes dislocated his kneecap on a quarterback sneak at Denver in October 2019. Which veteran backup finished Kansas City's 30-6 win?",
+    "answers": ["Matt Moore", "Chad Henne", "Chase Daniel", "Kyle Shurmur"],
+    "correctIndex": 0,
+    "explanation": "Kansas City had signed Moore on the eve of the season after Chad Henne got hurt; that night he hit Tyreek Hill for a 57-yard touchdown.",
+    "source": "https://www.foxsports.com/stories/nfl/chiefs-move-on-with-moore-while-mahomes-rehabs-injury"
+  },
+  {
+    "id": "d20261212-02",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 1,
+    "question": "Louisville's Lamar Jackson won the 2016 Heisman, but which quarterback beat him for that year's Davey O'Brien Award?",
+    "answers": ["Deshaun Watson", "Baker Mayfield", "Jake Browning", "Sam Darnold"],
+    "correctIndex": 0,
+    "explanation": "Watson became a repeat O'Brien winner, having also taken the award in 2015, and a month later he beat Alabama for the national title.",
+    "source": "https://www.thescore.com/ncaaf/news/1178407"
+  },
+  {
+    "id": "d20261212-03",
+    "league": "FBS",
+    "category": "championships",
+    "difficulty": 1,
+    "question": "Cincinnati became the first Group of Five team to make the College Football Playoff after the 2021 season, falling 27-6 to Alabama in the Cotton Bowl. Who was the Bearcats' quarterback?",
+    "answers": ["Desmond Ridder", "Ben Bryant", "Hayden Moore", "Evan Prater"],
+    "correctIndex": 0,
+    "explanation": "Ridder led Cincinnati to a 13-0 start and was drafted by Atlanta in the third round in 2022.",
+    "source": "https://www.espn.com/college-football/story/_/id/32970176/no-1-alabama-advances-college-football-playoff-title-game-27-6-win-no-4-cincinnati-goodyear-cotton-bowl-classic"
+  },
+  {
+    "id": "d20261212-04",
+    "league": "NFL",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Jets receiver Garrett Wilson won the 2022 AP Offensive Rookie of the Year award on points. Which rookie actually received the most first-place votes?",
+    "answers": ["Kenneth Walker III", "Chris Olave", "Brock Purdy", "Dameon Pierce"],
+    "correctIndex": 0,
+    "explanation": "Walker got 19 first-place votes to Wilson's 18, but the AP's new weighted ballot (first, second and third place) gave Wilson the award.",
+    "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-point-out-kenneth-walker-iii-got-the-most-first-place-votes-for-offensive-rookie-of-year"
+  },
+  {
+    "id": "d20261212-05",
+    "league": "NFL",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Joe Flacco won the 2023 AP Comeback Player of the Year award after going 4-1 as Cleveland's starter, with Bills safety Damar Hamlin second. Which quarterback finished third?",
+    "answers": ["Baker Mayfield", "Matthew Stafford", "Tua Tagovailoa", "Brock Purdy"],
+    "correctIndex": 0,
+    "explanation": "Mayfield drew 10 first-place votes for his Tampa Bay revival. Hamlin actually had the most first-place votes (21), but Flacco won on total points.",
+    "source": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-flacco-wins-comeback-player-of-the-year-over-damar-hamlin"
+  },
+  {
+    "id": "d20261212-06",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Michigan's Devin Bush, Alabama's Dylan Moses and Clemson's Tre Lamar were all finalists for the 2018 Butkus Award. Which linebacker won it?",
+    "answers": ["Devin White", "Josh Allen", "Mack Wilson", "Te'von Coney"],
+    "correctIndex": 0,
+    "explanation": "White became the first LSU player to win the Butkus, and Tampa Bay took him fifth overall in 2019.",
+    "source": "https://foxsports.com/stories/college-football/devin-white-is-first-lsu-linebacker-to-win-butkus-award"
+  },
+  {
+    "id": "d20261212-07",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Alabama's 2020 national title team swept the Outland Trophy and the Rimington Trophy. Which Crimson Tide center won the Rimington?",
+    "answers": ["Landon Dickerson", "Alex Leatherwood", "Deonte Brown", "Chris Owens"],
+    "correctIndex": 0,
+    "explanation": "Dickerson had transferred from Florida State before the 2019 season; tackle Alex Leatherwood took the Outland.",
+    "source": "https://www.si.com/college/alabama/bamacentral/alabama-ol-landon-dickerson-wins-2020-rimington-trophy"
+  },
+  {
+    "id": "d20261212-08",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 3,
+    "question": "Brandon Aiyuk's 51-yard catch that sparked San Francisco's comeback in the January 2024 NFC Championship Game bounced off the facemask of which Lions cornerback?",
+    "answers": ["Kindle Vildor", "Jerry Jacobs", "Cameron Sutton", "Brian Branch"],
+    "correctIndex": 0,
+    "explanation": "Three plays later Brock Purdy hit Aiyuk for a touchdown, and the 49ers rallied from 24-7 down at halftime to win 34-31.",
+    "source": "https://www.cbssports.com/nfl/news/49ers-brandon-aiyuk-makes-sensational-catch-off-lions-defenders-helmet-sets-up-key-td-in-nfc-title-game-win"
+  },
+  {
+    "id": "d20261212-09",
+    "league": "FBS",
+    "category": "recruiting/college careers",
+    "difficulty": 3,
+    "question": "Before winning the 2010 Lombardi Award and the national title at Auburn, Nick Fairley spent two years at which Mississippi junior college?",
+    "answers": ["Copiah-Lincoln CC", "Hinds CC", "East Mississippi CC", "Mississippi Gulf Coast CC"],
+    "correctIndex": 0,
+    "explanation": "Fairley had committed to Auburn out of high school but didn't qualify academically; he later was defensive player of the game in the BCS title win over Oregon.",
+    "source": "https://en.wikipedia.org/wiki/Nick_Fairley"
+  },
+  {
+    "id": "d20261212-10",
+    "league": "FBS",
+    "category": "stat line",
+    "difficulty": 3,
+    "question": "Kentucky's Josh Allen swept the 2018 Bednarik Award and Nagurski Trophy. How many sacks did he finish that season with?",
+    "answers": ["17", "13", "15.5", "19.5"],
+    "correctIndex": 0,
+    "explanation": "Three of them came in the Citrus Bowl win over Penn State, and Jacksonville drafted him seventh overall in 2019.",
+    "source": "https://ukathletics.com/sports/football/roster/josh-allen/6473"
+  }
+]
