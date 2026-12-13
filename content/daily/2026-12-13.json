@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20261213-01",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "question": "With Le'Veon Bell sitting out all of 2018 in a contract standoff, which second-year back took over as Pittsburgh's lead runner and made the Pro Bowl?",
+    "answers": [
+      "James Conner",
+      "Jaylen Samuels",
+      "Stevan Ridley",
+      "Fitzgerald Toussaint"
+    ],
+    "correctIndex": 0,
+    "explanation": "Conner, a 2017 third-round pick out of Pitt, had beaten Hodgkin's lymphoma in college before his Pro Bowl breakout in Bell's absence.",
+    "source": "https://www.nfl.com/news/james-conner-never-felt-pressure-replacing-rb-bell-0ap3000001012751"
+  },
+  {
+    "id": "d20261213-02",
+    "league": "FBS",
+    "category": "college careers",
+    "difficulty": 1,
+    "question": "Before his record-setting run at Tennessee, quarterback Hendon Hooker transferred to Knoxville in 2021 from which ACC school?",
+    "answers": [
+      "Virginia Tech",
+      "Virginia",
+      "Louisville",
+      "North Carolina"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hooker split time as the Hokies' starter, then signed with Tennessee as a graduate transfer in January 2021.",
+    "source": "https://utsports.com/news/2021/1/8/football-adds-graduate-transfer-quarterback-hendon-hooker"
+  },
+  {
+    "id": "d20261213-03",
+    "league": "FBS",
+    "category": "championships",
+    "difficulty": 1,
+    "question": "Redshirt freshman J.T. Barrett opened Ohio State's 2014 national title season as the starter because which quarterback was lost for the year after hurting his throwing shoulder in an August practice?",
+    "answers": [
+      "Braxton Miller",
+      "Cardale Jones",
+      "Kenny Guiton",
+      "Joe Bauserman"
+    ],
+    "correctIndex": 0,
+    "explanation": "Miller was the reigning two-time Big Ten Offensive Player of the Year; when he returned in 2015, he moved to H-back and receiver.",
+    "source": "https://www.espn.com/college-football/story/_/id/11376253/braxton-miller-ohio-state-buckeyes-miss-season-due-shoulder-injury"
+  },
+  {
+    "id": "d20261213-04",
+    "league": "NFL",
+    "category": "super bowl",
+    "difficulty": 2,
+    "question": "Seattle led Denver 22-0 at halftime of Super Bowl 48. Which Seahawk took the opening kick of the third quarter 87 yards to the end zone?",
+    "answers": [
+      "Percy Harvin",
+      "Doug Baldwin",
+      "Golden Tate",
+      "Jermaine Kearse"
+    ],
+    "correctIndex": 0,
+    "explanation": "Acquired from Minnesota that offseason, Harvin had missed nearly all of the regular season after hip surgery.",
+    "source": "https://sports.yahoo.com/harvin-39-87-yard-kickoff-return-key-blow-055155639--nfl.html"
+  },
+  {
+    "id": "d20261213-05",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 2,
+    "question": "In his second NFL start, in September 2018, rookie Josh Allen hurdled which Vikings linebacker on a run during Buffalo's 27-6 upset in Minnesota?",
+    "answers": [
+      "Anthony Barr",
+      "Eric Kendricks",
+      "Ben Gedeon",
+      "Harrison Smith"
+    ],
+    "correctIndex": 0,
+    "explanation": "Buffalo had been a 16.5-point underdog; Allen accounted for three touchdowns, including a 26-yard pass to Jason Croom.",
+    "source": "https://www.si.com/nfl/2018/09/23/josh-allen-hurdle-anthony-barr-bills-vikings"
+  },
+  {
+    "id": "d20261213-06",
+    "league": "NFL",
+    "category": "iconic plays",
+    "difficulty": 2,
+    "question": "Protecting a 10-6 lead at Dallas in December 2007, which Eagles running back broke free late and deliberately went down at the 1-yard line instead of scoring, so Philadelphia could run out the clock?",
+    "answers": [
+      "Brian Westbrook",
+      "Correll Buckhalter",
+      "Tony Hunt",
+      "LeSean McCoy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Right tackle Jon Runyan had told him to take a knee if he got to the 1, a selfless choice that cost many fantasy owners a touchdown.",
+    "source": "https://www.nfl.com/_amp/westbrook-heeded-runyan-s-advice-on-stopping-at-1-09000d5d805331ad"
+  },
+  {
+    "id": "d20261213-07",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Wisconsin's Ron Dayne won the 1999 Heisman Trophy. Who finished second in the voting?",
+    "answers": [
+      "Joe Hamilton",
+      "Michael Vick",
+      "Drew Brees",
+      "Chad Pennington"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Georgia Tech quarterback did take home the 1999 Davey O'Brien Award as the nation's best quarterback.",
+    "source": "https://en.wikipedia.org/wiki/Joe_Hamilton_(American_football)"
+  },
+  {
+    "id": "d20261213-08",
+    "league": "NFL",
+    "category": "super bowl",
+    "difficulty": 3,
+    "question": "Odell Beckham Jr. opened the scoring in the Rams' 23-20 win over Cincinnati in February 2022 with a 17-yard grab, then tore his ACL in the second quarter. Which Bengals defender did he beat on that play?",
+    "answers": [
+      "Mike Hilton",
+      "Eli Apple",
+      "Chidobe Awuzie",
+      "Jessie Bates III"
+    ],
+    "correctIndex": 0,
+    "explanation": "Beckham had two catches for 52 yards in Super Bowl 56 before his non-contact knee injury, and Cooper Kupp's late touchdown won it for Los Angeles.",
+    "source": "https://www.foxsports.com/articles/nfl/rams-receiver-beckham-injures-left-knee-in-2nd-quarter"
+  },
+  {
+    "id": "d20261213-09",
+    "league": "FBS",
+    "category": "records",
+    "difficulty": 3,
+    "question": "East Carolina's Zay Jones caught 158 passes in 2016 to set the FBS single-season receptions record. Whose 2009 mark of 155 did he break?",
+    "answers": [
+      "Freddie Barnes",
+      "Jordan White",
+      "Austin Collie",
+      "Corey Davis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Barnes set the old mark at Bowling Green; Jones also left East Carolina as the FBS career receptions leader.",
+    "source": "https://en.wikipedia.org/wiki/Zay_Jones"
+  },
+  {
+    "id": "d20261213-10",
+    "league": "FBS",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Stanford's Christian McCaffrey broke Barry Sanders' FBS record of 3,250 all-purpose yards in 2015. What was his final total, Rose Bowl included?",
+    "answers": [
+      "3,864",
+      "3,496",
+      "3,612",
+      "4,012"
+    ],
+    "correctIndex": 0,
+    "explanation": "He passed Sanders with 461 all-purpose yards in the Pac-12 title game against USC, then set a Rose Bowl all-purpose record in the rout of Iowa.",
+    "source": "https://www.thescore.com/ncaaf/news/1556815"
+  }
+]
