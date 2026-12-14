@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20261214-01",
+    "league": "NFL",
+    "category": "super bowl",
+    "difficulty": 1,
+    "question": "James White's 1-yard run with under a minute left pulled New England within two in Super Bowl 51. Which Patriot then took a quick screen from Tom Brady and pushed across the goal line on the two-point try that tied Atlanta 28-28?",
+    "answers": [
+      "Danny Amendola",
+      "Julian Edelman",
+      "Chris Hogan",
+      "Martellus Bennett"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amendola's catch capped a comeback from 28-3 down, and New England won 34-28 in the first overtime game in Super Bowl history.",
+    "source": "https://africa.espn.com/nfl/story/_/id/18628898/how-new-england-patriots-converted-two-point-tries-super-bowl-li"
+  },
+  {
+    "id": "d20261214-02",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "question": "Ben Roethlisberger's 2019 season ended with an elbow injury in a Week 2 loss to Seattle. Which second-year quarterback replaced him as Pittsburgh's starter?",
+    "answers": [
+      "Mason Rudolph",
+      "Devlin Hodges",
+      "Joshua Dobbs",
+      "Landry Jones"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rudolph, a 2018 third-round pick out of Oklahoma State, finished the Seattle game and took over, though undrafted rookie Devlin 'Duck' Hodges later started several games that season.",
+    "source": "https://www.theringer.com/nfl/2019/9/16/20869004/ben-roethlisberger-elbow-injury-surgery-pittsburgh-steelers-mason-rudolph"
+  },
+  {
+    "id": "d20261214-03",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "In Tom Brady's first season in Tampa Bay, the Buccaneers won three road playoff games on the way to Super Bowl 55. Which team did they beat in the NFC Championship Game?",
+    "answers": [
+      "Green Bay Packers",
+      "New Orleans Saints",
+      "Washington Football Team",
+      "Los Angeles Rams"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tampa Bay won 31-26 at Lambeau Field in January 2021 after beating Washington in the wild-card round and New Orleans in the divisional round.",
+    "source": "https://www.pro-football-reference.com/boxscores/202101240gnb.htm"
+  },
+  {
+    "id": "d20261214-04",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Which pass rusher led the NFL with 19.5 sacks in 2019, his first season with Tampa Bay after leaving Denver as a free agent?",
+    "answers": [
+      "Shaquil Barrett",
+      "Chandler Jones",
+      "Cameron Jordan",
+      "T.J. Watt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Barrett, undrafted out of Colorado State, edged Arizona's Chandler Jones (19) for the sack title and set a Buccaneers single-season record.",
+    "source": "https://africa.espn.com/nfl/story/_/id/28359004/final-nfl-stats-leaders-every-major-category-2019-season"
+  },
+  {
+    "id": "d20261214-05",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 2,
+    "question": "When the Giants traded Odell Beckham Jr. to Cleveland in March 2019, they got the No. 17 pick, a third-rounder and which young safety?",
+    "answers": [
+      "Jabrill Peppers",
+      "Damarious Randall",
+      "Derrick Kindred",
+      "Morgan Burnett"
+    ],
+    "correctIndex": 0,
+    "explanation": "Peppers was the Browns' 2017 first-round pick out of Michigan, and New York used the No. 17 pick on defensive tackle Dexter Lawrence.",
+    "source": "https://www.si.com/nfl/2019/03/13/odell-beckham-trade-giants-browns"
+  },
+  {
+    "id": "d20261214-06",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "question": "With Kirk Cousins out for the year with a torn Achilles, which Vikings rookie started at Atlanta in November 2023, only to leave with a concussion in the first quarter?",
+    "answers": [
+      "Jaren Hall",
+      "Joshua Dobbs",
+      "Nick Mullens",
+      "Sean Mannion"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hall, a fifth-round pick out of BYU, gave way to Joshua Dobbs, who had been traded from Arizona days earlier and rallied Minnesota to a 31-28 win.",
+    "source": "https://www.nfl.com/news/vikings-qb-jaren-hall-suffers-concussion-vs-falcons"
+  },
+  {
+    "id": "d20261214-07",
+    "league": "NFL",
+    "category": "super bowl",
+    "difficulty": 2,
+    "question": "Five different Chiefs scored touchdowns in Kansas City's 38-35 win over Philadelphia in Super Bowl 57. Which rookie caught a 4-yard touchdown pass from Patrick Mahomes?",
+    "answers": [
+      "Skyy Moore",
+      "Isiah Pacheco",
+      "Kadarius Toney",
+      "Justin Watson"
+    ],
+    "correctIndex": 0,
+    "explanation": "Moore was wide open for his first career touchdown; fellow rookie Isiah Pacheco scored on a run, while Travis Kelce, Kadarius Toney and Nick Bolton also found the end zone.",
+    "source": "https://www.nfl.com/videos/skyy-moore-becomes-fifth-different-chief-to-score-td-in-sb-lvii-on-wide-open-4-y"
+  },
+  {
+    "id": "d20261214-08",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 3,
+    "question": "Seattle sent two first-round picks and a third-rounder to the Jets for Jamal Adams in July 2020. Which veteran safety also went to New York in the deal?",
+    "answers": [
+      "Bradley McDougald",
+      "Quandre Diggs",
+      "Tedric Thompson",
+      "Lano Hill"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Jets also sent Seattle a 2022 fourth-round pick, and they used the first of the Seahawks' first-rounders to help move up for tackle Alijah Vera-Tucker in 2021.",
+    "source": "https://www.seahawks.com/news/seahawks-acquire-all-pro-safety-jamal-adams-in-trade-with-jets"
+  },
+  {
+    "id": "d20261214-09",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Justin Herbert broke Baker Mayfield's rookie record of 27 touchdown passes in 2020. How many did Herbert finish the season with?",
+    "answers": [
+      "31",
+      "28",
+      "30",
+      "33"
+    ],
+    "correctIndex": 0,
+    "explanation": "Herbert, the No. 6 overall pick out of Oregon, also threw for 4,336 yards and was named AP Offensive Rookie of the Year.",
+    "source": "https://www.nfl.com/news/chargers-qb-justin-herbert-ap-offensive-rookie-of-the-year"
+  },
+  {
+    "id": "d20261214-10",
+    "league": "NFL",
+    "category": "stat line",
+    "difficulty": 3,
+    "question": "Aaron Rodgers won his third MVP in 2020 while throwing just five interceptions. How many touchdown passes did he throw that season?",
+    "answers": [
+      "48",
+      "45",
+      "46",
+      "50"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 48 touchdowns were a career high and led the NFL, and his 121.5 passer rating also topped the league.",
+    "source": "https://www.nfl.com/news/packers-qb-aaron-rodgers-named-2020-ap-nfl-most-valuable-player"
+  }
+]
