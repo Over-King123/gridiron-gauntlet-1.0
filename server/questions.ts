@@ -67,6 +67,47 @@ export function shuffle<T>(arr: T[], rng: Rng): T[] {
  */
 export const isClassic = (q: Question) => !!q.tags?.includes("classic");
 
+// ---------------- era: 2004 onward ----------------
+
+/** New content covers the 2004 season onward (Super Bowl 38, played Feb 2004, is the earliest Super Bowl allowed). */
+export const ERA_START_YEAR = 2004;
+const ERA_FIRST_SUPER_BOWL = 38;
+/** First Daily date the 2004-onward rule applies to; earlier sets were written under the old 1990 rule. */
+export const ERA_RULE_START = "2026-12-17";
+
+/** Why a question falls before the era: a classic tag, a year before 2004, or a Super Bowl before 38. Empty = fine. */
+export function preEraReasons(q: Question): string[] {
+  const text = `${q.question} ${q.answers.join(" ")} ${q.explanation}`;
+  const out: string[] = [];
+  if (isClassic(q)) out.push("classic tag");
+  for (const m of text.matchAll(/\b(1[89]\d\d|20\d\d)(s)?\b/g)) if (Number(m[1]) < ERA_START_YEAR) out.push(m[0]);
+  for (const m of text.matchAll(/Super Bowl (\d+)/g)) if (Number(m[1]) < ERA_FIRST_SUPER_BOWL) out.push(m[0]);
+  return out;
+}
+export const inEra = (q: Question) => preEraReasons(q).length === 0;
+
+/**
+ * Ten random questions for a solo practice game: 3 easy, 4 medium, 3 hard, both leagues,
+ * 2004 onward only, played easy to hard.
+ */
+export function soloQuestions(pool: Question[], rng: Rng, mix: [number, number, number] = [3, 4, 3]): Question[] {
+  const eligible = pool.filter(inEra);
+  const out: Question[] = [];
+  for (let tier = 1; tier <= 3; tier++) {
+    const want = mix[tier - 1];
+    const byLeague = LEAGUES.map((l) => shuffle(eligible.filter((q) => q.difficulty === tier && q.league === l), rng));
+    let turn = rng() < 0.5 ? 0 : 1;
+    const got: Question[] = [];
+    while (got.length < want && (byLeague[0].length || byLeague[1].length)) {
+      const q = byLeague[turn].shift() ?? byLeague[1 - turn].shift();
+      if (q) got.push(q);
+      turn = 1 - turn;
+    }
+    out.push(...shuffle(got, rng));
+  }
+  return out;
+}
+
 export function selectQuestions(
   bank: Question[],
   mode: LeagueMode,
@@ -172,6 +213,12 @@ export function validateDailySet(date: string, set: Question[], others: Question
   if (theme?.division) {
     for (const q of set)
       if (!q.tags?.includes(theme.division)) errs.push(`${date} ${q.id}: ${theme.name} questions need the tag "${theme.division}"`);
+  }
+  if (date >= ERA_RULE_START) {
+    for (const q of set) {
+      const why = preEraReasons(q);
+      if (why.length) errs.push(`${date} ${q.id}: questions must be from ${ERA_START_YEAR} onward (${why.join(", ")})`);
+    }
   }
   if (theme?.key === "throwback") {
     // Throwback Thursday: nothing from the College Football Playoff era (2014 season onward)

@@ -45,6 +45,18 @@ export const PALETTES: Record<Season | "default", Palette> = {
     line: "rgba(200,255,220,0.14)", chalk: "#f4fbf6", muted: "#93b3a1", good: "#3ddc84", bad: "#ff5a5f",
     numbers: "#f2c94c", pieces: ["❄", "•", "•", "❅", "•"], kind: "snow",
   },
+  newyear: {
+    bg: "radial-gradient(100% 55% at 50% -5%, #2a2470 0%, #0f1236 45%, #04050f 80%)",
+    accent: "#f2c94c", accentInk: "#1a1200", panel: "#0d1128", panel2: "#141a38",
+    line: "rgba(200,210,255,0.14)", chalk: "#f5f6ff", muted: "#9ea4c8", good: "#4ce0b3", bad: "#ff5a5f",
+    numbers: "#f2c94c", pieces: ["✦", "•", "✦", "•", "✦"], kind: "snow",
+  },
+  playoffs: {
+    bg: "radial-gradient(100% 55% at 50% -5%, #1d3a66 0%, #0b1730 45%, #03070f 80%)",
+    accent: "#e0b43c", accentInk: "#120c00", panel: "#0a1426", panel2: "#101d35",
+    line: "rgba(190,210,240,0.14)", chalk: "#f2f5fa", muted: "#9aa8bf", good: "#3ddc84", bad: "#ff5a5f",
+    numbers: "#e0b43c", pieces: ["🏈", "🏆", "🏈"], kind: "fall",
+  },
 };
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

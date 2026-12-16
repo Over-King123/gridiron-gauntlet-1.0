@@ -2,7 +2,7 @@ import crypto from "node:crypto";
 import type { Question } from "../shared/types.ts";
 import type { KV } from "./store.ts";
 import { cleanName } from "./room.ts";
-import { isClassic } from "./questions.ts";
+import { ERA_RULE_START, inEra, isClassic } from "./questions.ts";
 import { weeklyTheme } from "../shared/themes.ts";
 
 // ---------------- configuration ----------------
@@ -92,7 +92,9 @@ export function dailyQuestions(bank: Question[], date: string, cfg = DAILY_CONFI
   // weekday league themes (NFL Monday, College Tuesday, Division Friday) when no set was written
   const league = weeklyTheme(date)?.league ?? null;
   const order = (pool: Question[]) => pool.slice().sort((a, b) => h(cfg.seed + a.id) - h(cfg.seed + b.id) || (a.id < b.id ? -1 : 1));
-  const modern = bank.filter((q) => !isClassic(q));
+  // from ERA_RULE_START on, the fallback schedule only uses 2004-onward questions and no classics
+  const eraOnly = date >= ERA_RULE_START;
+  const modern = bank.filter((q) => (eraOnly ? inEra(q) : !isClassic(q)));
   const picked: Question[] = [];
   for (let tier = 1; tier <= 3; tier++) {
     const want = cfg.mix[tier - 1];
@@ -116,7 +118,7 @@ export function dailyQuestions(bank: Question[], date: string, cfg = DAILY_CONFI
   }
   // an old-school sprinkle every third day: swap one same-tier question for a classic
   const classics = order(bank.filter(isClassic));
-  if (cfg.maxClassic > 0 && classics.length && day % 3 === 0) {
+  if (!eraOnly && cfg.maxClassic > 0 && classics.length && day % 3 === 0) {
     const c = classics[Math.floor(day / 3) % classics.length];
     const slot = league && c.league !== league ? -1 : picked.findIndex((q) => q.difficulty === c.difficulty);
     if (slot !== -1) picked[slot] = c;

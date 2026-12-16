@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { markDailyDone } from "./Solo.tsx";
 
 
 const LETTERS = ["A", "B", "C", "D"];
@@ -86,7 +87,7 @@ const fmtReset = (ms: number) => {
 
 // ---------- component ----------
 
-export function DailyApp({ onExit, logo }: { onExit: () => void; logo: React.ReactNode }) {
+export function DailyApp({ onExit, onSolo, logo }: { onExit: () => void; onSolo: () => void; logo: React.ReactNode }) {
   const [state, setState] = useState<DailyState | null>(null);
   const [board, setBoard] = useState<Board | null>(null);
   const [loading, setLoading] = useState(true);
@@ -94,6 +95,7 @@ export function DailyApp({ onExit, logo }: { onExit: () => void; logo: React.Rea
 
   const remember = (s: DailyState) => {
     setState(s);
+    if (s.finished) markDailyDone(s.date);
     store("gg-daily", { date: s.date, attemptId: s.attemptId });
   };
 
@@ -114,7 +116,10 @@ export function DailyApp({ onExit, logo }: { onExit: () => void; logo: React.Rea
           try {
             const s = await api<DailyState>("/daily/state", saved);
             setState(s);
-            if (s.finished) loadBoard(s.attemptId);
+            if (s.finished) {
+              markDailyDone(s.date);
+              loadBoard(s.attemptId);
+            }
           } catch {
             store("gg-daily", null); // old or reset attempt: start fresh
           }
@@ -152,7 +157,7 @@ export function DailyApp({ onExit, logo }: { onExit: () => void; logo: React.Rea
   if (loading && !state && !board) body = <p className="muted pulse center-text">Loading…</p>;
   else if (!state) body = <Intro board={board} onStart={begin} busy={loading} />;
   else if (!state.finished) body = <Play key={state.attemptId} state={state} onState={remember} />;
-  else body = <Finished state={state} board={board} onState={remember} reloadBoard={() => loadBoard(state.attemptId)} />;
+  else body = <Finished state={state} board={board} onState={remember} reloadBoard={() => loadBoard(state.attemptId)} onSolo={onSolo} />;
 
   return (
     <main className="screen">
@@ -291,11 +296,13 @@ function Finished({
   board,
   onState,
   reloadBoard,
+  onSolo,
 }: {
   state: DailyState;
   board: Board | null;
   onState: (s: DailyState) => void;
   reloadBoard: () => void;
+  onSolo: () => void;
 }) {
   const [name, setName] = useState(() => {
     try {
@@ -354,6 +361,10 @@ function Finished({
         {state.timeMs != null && <p className="muted">Time: {fmtTime(state.timeMs)}</p>}
         <button className="btn ghost small" onClick={share}>
           {copied ? "Copied" : "Share"}
+        </button>
+        <button className="btn primary big solo-cta" onClick={onSolo}>
+          <span>Quick 10</span>
+          <small>Unlocked · 10 random questions, play as many as you like</small>
         </button>
       </section>
 

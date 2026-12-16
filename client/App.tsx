@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { LeagueMode, PublicPlayer, RoomSnapshot } from "../shared/types.ts";
 import { actions, useCountdown, useStore } from "./game.ts";
 import { DailyApp } from "./Daily.tsx";
+import { SoloApp, dailyDoneToday } from "./Solo.tsx";
 import { SeasonLayer, currentSeason, seasonBadge, useSeason } from "./season.tsx";
 import { chicagoDate, weeklyTheme } from "../shared/themes.ts";
 
@@ -12,20 +13,25 @@ export function App() {
   const { room, connected, resuming, notice } = useStore();
   const season = useMemo(currentSeason, []);
   useSeason(season);
-  const [daily, setDaily] = useState(() => /^\/daily\/?$/i.test(location.pathname));
-  const openDaily = (on: boolean) => {
-    setDaily(on);
-    history.replaceState(null, "", on ? "/daily" : "/");
+  const [view, setView] = useState<"home" | "daily" | "solo">(() =>
+    /^\/daily\/?$/i.test(location.pathname) ? "daily" : /^\/solo\/?$/i.test(location.pathname) ? "solo" : "home",
+  );
+  const open = (v: "home" | "daily" | "solo") => {
+    setView(v);
+    history.replaceState(null, "", v === "home" ? "/" : `/${v}`);
+    window.scrollTo({ top: 0 });
   };
   const initialCode = useMemo(() => {
-    const m = location.pathname.match(/^\/([A-Za-z]{4})\/?$/) ?? location.search.match(/[?&]code=([A-Za-z]{4})/);
+    const path = /^\/solo\/?$/i.test(location.pathname) ? "" : location.pathname;
+    const m = path.match(/^\/([A-Za-z]{4})\/?$/) ?? location.search.match(/[?&]code=([A-Za-z]{4})/);
     return m ? m[1].toUpperCase() : "";
   }, []);
 
   let body: React.ReactNode;
   if (resuming) body = <Splash text="Rejoining your game…" />;
-  else if (!room && daily) body = <DailyApp onExit={() => openDaily(false)} logo={<Logo small />} />;
-  else if (!room) body = <Entry initialCode={initialCode} onDaily={() => openDaily(true)} />;
+  else if (!room && view === "daily") body = <DailyApp onExit={() => open("home")} onSolo={() => open("solo")} logo={<Logo small />} />;
+  else if (!room && view === "solo") body = <SoloApp onExit={() => open("home")} onDaily={() => open("daily")} logo={<Logo small />} />;
+  else if (!room) body = <Entry initialCode={initialCode} onDaily={() => open("daily")} onSolo={() => open("solo")} />;
   else if (room.phase === "lobby") body = <Lobby room={room} />;
   else if (room.phase === "question" || room.phase === "reveal") body = <QuestionScreen room={room} />;
   else if (room.phase === "leaderboard") body = <Leaderboard room={room} />;
@@ -66,7 +72,7 @@ function Logo({ small }: { small?: boolean }) {
 
 // ---------------- landing / create / join ----------------
 
-function Entry({ initialCode, onDaily }: { initialCode: string; onDaily: () => void }) {
+function Entry({ initialCode, onDaily, onSolo }: { initialCode: string; onDaily: () => void; onSolo: () => void }) {
   const [mode, setMode] = useState<"home" | "create" | "join">(initialCode ? "join" : "home");
   const [name, setName] = useState(() => localStorage.getItem("gg-name") ?? "");
   const [code, setCode] = useState(initialCode);
@@ -74,6 +80,7 @@ function Entry({ initialCode, onDaily }: { initialCode: string; onDaily: () => v
   const [err, setErr] = useState("");
   const badge = useMemo(() => seasonBadge(currentSeason()), []);
   const todayTheme = useMemo(() => weeklyTheme(chicagoDate()), []);
+  const soloUnlocked = useMemo(dailyDoneToday, []);
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -105,6 +112,10 @@ function Entry({ initialCode, onDaily }: { initialCode: string; onDaily: () => v
           <button className="btn primary big daily-cta" onClick={onDaily}>
             <span>Daily Gauntlet</span>
             <small>{todayTheme ? `${todayTheme.name} · 10 questions` : "10 questions · new every day"}</small>
+          </button>
+          <button className={`btn ${soloUnlocked ? "primary" : "ghost"} solo-cta`} onClick={onSolo}>
+            <span>{soloUnlocked ? "Quick 10" : "🔒 Quick 10"}</span>
+            <small>{soloUnlocked ? "Solo · 10 random questions" : "Finish today's Daily to unlock"}</small>
           </button>
           <div className="divider">
             <span>Multiplayer</span>

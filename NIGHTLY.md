@@ -31,7 +31,7 @@ Days are America/Chicago calendar days. `npm run validate` enforces the league a
 | Monday | NFL Monday | All 10 questions NFL. |
 | Tuesday | College Tuesday | All 10 questions FBS. |
 | Wednesday | Hodgepodge Wednesday | Anything goes: mixed leagues and topics (at least 4 NFL, 4 FBS), spread across many teams, eras and kinds of questions. |
-| Thursday | Throwback Thursday | Everything happened **before the College Football Playoff era**, so nothing from the 2014 season onward (latest NFL game Super Bowl 48, latest college game the January 2014 BCS title game). Mixed leagues (at least 4 NFL, 4 FBS). Don't mention any year from 2015 on, even in explanations; the validator rejects it. The 1990-onward rule and the one-classic cap still apply. |
+| Thursday | Throwback Thursday | Everything happened **from 2004 up to the College Football Playoff era**: the 2004 through 2013 seasons (NFL: Super Bowl 38 through Super Bowl 48; college: up to the January 2014 BCS title game). Mixed leagues (at least 4 NFL, 4 FBS). Don't mention any year from 2015 on, or before 2004, even in explanations; the validator rejects both. |
 | Friday | Division Friday | All 10 questions NFL, all about that week's division (rotates AFC East, NFC East, AFC North, NFC North, AFC South, NFC South, AFC West, NFC West). Spread across all four teams, and give every question `"tags": ["<division>"]`, e.g. `"tags": ["AFC North"]`. |
 | Saturday, Sunday | Standard | Normal mixed set (at least 4 NFL, 4 FBS). |
 
@@ -44,8 +44,10 @@ All the content rules below apply on every day; a theme only narrows which quest
   plays them easy to hard.
 - **League mix:** on mixed days (Wednesday, Thursday, weekends), at least 4 NFL and at least 4 FBS. College questions are FBS programs only; never
   FCS. (An NFL player's FCS college is fine as an NFL question.)
-- **Era:** 1990 onward. At most one older question per day, and it must be iconic and carry
-  `"tags": ["classic"]`.
+- **Era (changed Dec 2026): 2004 onward only.** Every question must be about something from 2004 or
+  later (NFL: Super Bowl 38 onward). No "classic" questions, and don't mention any year before 2004 or a
+  Super Bowl before 38 anywhere, even in explanations or distractors; `npm run validate` rejects it.
+  Avoid pre-2004 events even when no year is written (a player's 1990s college career, an old record).
 - **Focus:** players first: careers, stat lines, draft slots, college-to-pro paths, awards, records,
   signature plays and big moments. Only an occasional coach, team or niche-rule question.
 - **No kicker questions:** don't ask about kickers or punters: no field goals, misses or kicking

@@ -6,7 +6,7 @@ import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { Server, type Socket } from "socket.io";
 import type { Ack, ClientToServer, LeagueMode, ServerToClient, SessionInfo } from "../shared/types.ts";
-import { loadDailySets, loadQuestionBank, multiplayerPool } from "./questions.ts";
+import { loadDailySets, loadQuestionBank, multiplayerPool, shuffle, soloQuestions } from "./questions.ts";
 import { GameError, Room } from "./room.ts";
 import { DAILY_CONFIG, Daily, DailyError, dateKey } from "./daily.ts";
 import { createStore } from "./store.ts";
@@ -292,6 +292,28 @@ api.post("/daily/name", route((req) => daily.submitName(req.body?.date, req.body
 api.get(
   "/daily/leaderboard",
   route((req) => daily.leaderboard(req.query.date as string | undefined, req.query.attemptId as string | undefined)),
+);
+// Solo "Quick 10": random practice questions from the bank and past Dailies (never today's or future sets).
+// Unlocked in the client after finishing the Daily; no leaderboard, so answers ship with the questions.
+api.get(
+  "/solo",
+  route(async () => {
+    const rng = () => crypto.randomInt(1_000_000) / 1_000_000;
+    const qs = soloQuestions(multiplayerPool(bank, dailySets, dateKey(Date.now())), rng);
+    return {
+      questions: qs.map((q) => {
+        const order = shuffle([0, 1, 2, 3], rng);
+        return {
+          league: q.league,
+          difficulty: q.difficulty,
+          question: q.question,
+          answers: order.map((i) => q.answers[i]),
+          correctIndex: order.indexOf(q.correctIndex),
+          explanation: q.explanation,
+        };
+      }),
+    };
+  }),
 );
 app.use("/api", api);
 
