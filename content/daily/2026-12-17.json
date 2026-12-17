@@ -1,0 +1,112 @@
+[
+  {
+    "id": "d20261217-01",
+    "league": "FBS",
+    "category": "iconic plays",
+    "difficulty": 1,
+    "question": "Jadeveon Clowney's helmet-popping hit in the fourth quarter of the January 2013 Outback Bowl forced a fumble that he recovered himself. Which Michigan running back did he hit?",
+    "answers": ["Vincent Smith", "Fitzgerald Toussaint", "Thomas Rawls", "Denard Robinson"],
+    "correctIndex": 0,
+    "explanation": "South Carolina scored on the very next play, a 31-yard Connor Shaw pass to Ace Sanders, and won 33-28 on Dylan Thompson's 32-yard touchdown to Bruce Ellington with 11 seconds left.",
+    "source": "https://en.wikipedia.org/wiki/2013_Outback_Bowl"
+  },
+  {
+    "id": "d20261217-02",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "Alabama escaped LSU 21-17 in November 2012 when AJ McCarron hit a freshman on a 28-yard screen pass for the winning touchdown with 51 seconds left. Who caught it?",
+    "answers": ["T.J. Yeldon", "Eddie Lacy", "Kevin Norwood", "Amari Cooper"],
+    "correctIndex": 0,
+    "explanation": "Kevin Norwood had caught three straight passes for 44 yards earlier on the 72-yard drive before McCarron found Yeldon on the screen.",
+    "source": "https://www.espn.com/college-football/recap/_/gameId/323080099"
+  },
+  {
+    "id": "d20261217-03",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "Leading 17-15 with about four minutes left in Super Bowl 46, New England faced second-and-11 at the Giants' 44 when a Tom Brady pass slipped through a receiver's hands. Who dropped it?",
+    "answers": ["Wes Welker", "Deion Branch", "Aaron Hernandez", "Rob Gronkowski"],
+    "correctIndex": 0,
+    "explanation": "Brady's third-down throw to Deion Branch also fell incomplete, and the Giants answered with an 88-yard drive capped by Ahmad Bradshaw's go-ahead touchdown.",
+    "source": "https://www.cbsnews.com/boston/news/welker-drop-in-fourth-quarter-dooms-patriots-in-super-bowl-xlvi"
+  },
+  {
+    "id": "d20261217-04",
+    "league": "FBS",
+    "category": "championships",
+    "difficulty": 2,
+    "question": "Florida routed Ohio State 41-14 in the January 2007 BCS title game. Which Gators defensive end was named the game's defensive MVP after sacking Troy Smith three times?",
+    "answers": ["Derrick Harvey", "Jarvis Moss", "Ray McDonald", "Reggie Nelson"],
+    "correctIndex": 0,
+    "explanation": "Harvey also scooped up a fumble forced by Jarvis Moss's sack of Smith and returned it to the Ohio State 5. Chris Leak was the offensive MVP.",
+    "source": "https://floridagators.com/news/2007/1/9/11413"
+  },
+  {
+    "id": "d20261217-05",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "Green Bay led Pittsburgh 21-17 entering the fourth quarter of Super Bowl 45 when Clay Matthews jarred the ball from Rashard Mendenhall on the period's first snap. Who fell on the fumble?",
+    "answers": ["Desmond Bishop", "A.J. Hawk", "Frank Zombo", "Erik Walden"],
+    "correctIndex": 0,
+    "explanation": "Nose tackle Ryan Pickett also hit Mendenhall on the play, and the Packers turned the takeaway into a touchdown drive for a 28-17 lead on the way to a 31-25 win.",
+    "source": "https://www.packers.com/news/turnovers-swing-game-packers-way-3338439"
+  },
+  {
+    "id": "d20261217-06",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "Michigan lost the January 2005 Rose Bowl 38-37 to Vince Young and Texas despite a three-touchdown day from which Wolverines receiver?",
+    "answers": ["Braylon Edwards", "Jason Avant", "Steve Breaston", "Tim Massaquoi"],
+    "correctIndex": 0,
+    "explanation": "Edwards caught 10 passes for 109 yards, and Steve Breaston piled up 221 kickoff return yards. Young ran for 192 yards and four touchdowns.",
+    "source": "https://bentley.umich.edu/athdept/football/bowls/2005rose.htm"
+  },
+  {
+    "id": "d20261217-07",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "Notre Dame stayed unbeaten in October 2012 by stopping Stanford at the goal line in overtime to win 20-13. Which Cardinal back was stuffed on the final fourth-down run?",
+    "answers": ["Stepfan Taylor", "Anthony Wilkerson", "Ryan Hewitt", "Lee Ward"],
+    "correctIndex": 0,
+    "explanation": "Officials ruled Taylor was stopped before the ball crossed the goal line, and replay upheld it. Tommy Rees, in for an injured Everett Golson, had thrown a 7-yard touchdown to TJ Jones on Notre Dame's overtime possession.",
+    "source": "https://fightingirish.com/defense-stands-tall-as-7-irish-stop-17-stanford-20-13-in-ot/"
+  },
+  {
+    "id": "d20261217-08",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 3,
+    "question": "On fourth-and-goal from the Baltimore 5 late in Super Bowl 47, Colin Kaepernick's pass for Michael Crabtree fell incomplete with no flag despite 49ers pleas for holding. Which Ravens cornerback was covering Crabtree?",
+    "answers": ["Jimmy Smith", "Cary Williams", "Corey Graham", "Chykie Brown"],
+    "correctIndex": 0,
+    "explanation": "Smith and Crabtree tangled through the route, but no penalty was called, and Baltimore held on to win 34-31 in Ray Lewis's final game.",
+    "source": "https://www.nfl.com/news/jimmy-smith-stands-by-defense-on-michael-crabtree-0ap1000000137419"
+  },
+  {
+    "id": "d20261217-09",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 3,
+    "question": "Indianapolis rallied from 21-3 down to beat New England 38-34 in the January 2007 AFC title game. Early in the fourth quarter, Dominic Rhodes fumbled near the goal line and a Colts offensive lineman fell on it in the end zone for a touchdown. Who was he?",
+    "answers": ["Jeff Saturday", "Ryan Diem", "Tarik Glenn", "Jake Scott"],
+    "correctIndex": 0,
+    "explanation": "The center's touchdown tied the game 28-28. New England's first touchdown had come the same way, when guard Logan Mankins recovered a fumble in the end zone in the first quarter.",
+    "source": "https://www.pro-football-reference.com/boxscores/200701210clt.htm"
+  },
+  {
+    "id": "d20261217-10",
+    "league": "FBS",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Aaron Rodgers opened Cal's 23-17 loss at No. 1 USC in October 2004 by completing pass after pass, tying the NCAA single-game record for consecutive completions. How many did he hit in a row?",
+    "answers": ["23", "20", "26", "25"],
+    "correctIndex": 0,
+    "explanation": "Counting the three straight he completed to finish the previous game against Oregon State, his streak reached 26, a new NCAA record. Cal's final drive stalled after reaching first-and-goal at the USC 9.",
+    "source": "https://usctrojans.com/news/2004/10/9/post_game_notes"
+  }
+]
