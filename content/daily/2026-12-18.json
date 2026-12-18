@@ -1,0 +1,122 @@
+[
+  {
+    "id": "d20261218-01",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "tags": ["NFC East"],
+    "question": "Tony Romo took over as Dallas's quarterback at halftime of a Monday night loss to the Giants in October 2006. Which starter did Bill Parcells pull?",
+    "answers": ["Drew Bledsoe", "Vinny Testaverde", "Jon Kitna", "Brad Johnson"],
+    "correctIndex": 0,
+    "explanation": "The Giants won that game 36-22, but Parcells named Romo the starter that week, and he held the job in Dallas for the next decade.",
+    "source": "https://aws.pro-football-reference.com/boxscores/200610230dal.htm"
+  },
+  {
+    "id": "d20261218-02",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "tags": ["NFC East"],
+    "question": "Eli Manning's streak of 210 straight regular-season starts ended in December 2017 when the Giants benched him for a game at Oakland. Who started at quarterback instead?",
+    "answers": ["Geno Smith", "Davis Webb", "Ryan Nassib", "Kyle Lauletta"],
+    "correctIndex": 0,
+    "explanation": "Only Brett Favre's 297 straight starts topped Manning's run. The benching drew such a backlash that Manning was back under center the following week.",
+    "source": "https://www.nfl.com/news/giants-to-start-geno-smith-over-eli-manning-vs-raiders-0ap3000000884762"
+  },
+  {
+    "id": "d20261218-03",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 1,
+    "tags": ["NFC East"],
+    "question": "In March 2004, Washington acquired running back Clinton Portis from Denver by sending the Broncos a second-round pick and which Pro Bowl cornerback?",
+    "answers": ["Champ Bailey", "Fred Smoot", "Shawn Springs", "Carlos Rogers"],
+    "correctIndex": 0,
+    "explanation": "Denver used that second-round pick, No. 41 overall, on running back Tatum Bell. Portis ran for 1,516 yards in his second Washington season, 2005.",
+    "source": "https://www.pro-football-reference.com/teams/was/2004_trades.htm"
+  },
+  {
+    "id": "d20261218-04",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 2,
+    "tags": ["NFC East"],
+    "question": "Dez Bryant's leaping fourth-down grab at Green Bay in the January 2015 divisional round was overturned on replay. Which Packers cornerback was covering him on the play?",
+    "answers": ["Sam Shields", "Tramon Williams", "Casey Hayward", "Davon House"],
+    "correctIndex": 0,
+    "explanation": "The ruling of a catch at the 1-yard line was reversed because Bryant was judged not to have completed the catch while going to the ground, and Green Bay held on to win 26-21.",
+    "source": "https://en.wikipedia.org/wiki/Dez_Caught_It"
+  },
+  {
+    "id": "d20261218-05",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 2,
+    "tags": ["NFC East"],
+    "question": "Minnesota led 7-0 early in the January 2018 NFC Championship Game when Case Keenum was hit as he threw. Which Eagles cornerback intercepted the pass and returned it 50 yards for a touchdown?",
+    "answers": ["Patrick Robinson", "Jalen Mills", "Ronald Darby", "Malcolm Jenkins"],
+    "correctIndex": 0,
+    "explanation": "The pick-six started 38 unanswered Philadelphia points in a 38-7 rout that sent Nick Foles and the Eagles to Super Bowl 52.",
+    "source": "https://www.si.com/nfl/2018/01/21/eagles-patrick-robinson-vikings-interception-pick-six-touchdown-video"
+  },
+  {
+    "id": "d20261218-06",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 2,
+    "tags": ["NFC East"],
+    "question": "Eli Manning's 37-yard Hail Mary on the last play of the first half at Green Bay in January 2012 gave the Giants a 20-10 halftime lead. Who caught it?",
+    "answers": ["Hakeem Nicks", "Victor Cruz", "Mario Manningham", "Jake Ballard"],
+    "correctIndex": 0,
+    "explanation": "Nicks went up over Charles Woodson and Charlie Peprah in the end zone, and the Giants went on to knock off the 15-1 Packers 37-20.",
+    "source": "https://giants.com/news/momemtum-shifts-before-halftime-6813131"
+  },
+  {
+    "id": "d20261218-07",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 2,
+    "tags": ["NFC East"],
+    "question": "In the 2021 draft, Dallas traded the No. 10 pick to division rival Philadelphia, which took DeVonta Smith. Whom did the Cowboys select two picks later at No. 12?",
+    "answers": ["Micah Parsons", "Jaycee Horn", "Patrick Surtain II", "Rashawn Slater"],
+    "correctIndex": 0,
+    "explanation": "Dallas also got the Eagles' third-round pick, No. 84, for moving down. Parsons went on to win AP Defensive Rookie of the Year that season.",
+    "source": "https://www.nfl.com/news/eagles-pick-alabama-wr-devonta-smith-at-no-10-after-trade-with-cowboys"
+  },
+  {
+    "id": "d20261218-08",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "tags": ["NFC East"],
+    "question": "Tiki Barber set the Giants' single-season rushing record in 2005. How many rushing yards did he finish with?",
+    "answers": ["1,860", "1,662", "1,518", "1,807"],
+    "correctIndex": 0,
+    "explanation": "Barber ran for 1,518 yards in 2004, 1,860 in 2005 and 1,662 in his final season, 2006. Only Seattle's Shaun Alexander ran for more in 2005.",
+    "source": "https://en.wikipedia.org/wiki/Tiki_Barber"
+  },
+  {
+    "id": "d20261218-09",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "tags": ["NFC East"],
+    "question": "Jason Witten set the NFL record for catches in a game by a tight end in a 29-24 loss to the Giants in October 2012. How many passes did he catch?",
+    "answers": ["18", "15", "16", "20"],
+    "correctIndex": 0,
+    "explanation": "Witten finished with 167 yards and beat the old tight end record by three catches, though Dallas fell short on a late comeback attempt.",
+    "source": "https://www.cbssports.com/nfl/news/jason-wittens-18-catches-a-tight-end-record"
+  },
+  {
+    "id": "d20261218-10",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 3,
+    "tags": ["NFC East"],
+    "question": "Washington beat Tampa Bay 17-10 in the January 2006 wild-card round. Which defender scooped up a first-quarter fumble and returned it 51 yards for a touchdown?",
+    "answers": ["Sean Taylor", "LaVar Arrington", "Ryan Clark", "Marcus Washington"],
+    "correctIndex": 0,
+    "explanation": "The score made it 14-0. LaVar Arrington's 21-yard interception return had set up Washington's first touchdown, a Clinton Portis run.",
+    "source": "https://www.nfl.com/news/redskins-defense-eliminates-bucs-17-10-09000d5d8014d872"
+  }
+]
