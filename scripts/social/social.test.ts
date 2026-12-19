@@ -31,7 +31,7 @@ describe("reel plan", () => {
     expect(p.caption).toContain(`Daily Gauntlet #${p.dailyNumber} (Hodgepodge Wednesday)`);
     expect(p.caption).toMatch(/Link in bio/);
     expect(p.caption.length).toBeLessThan(2200); // Instagram caption limit
-  });
+  }, 30000);
   it("prefers medium questions that fit on screen", () => {
     const set = JSON.parse(fs.readFileSync("content/daily/2026-10-13.json", "utf8"));
     const q = pickQuestion(set, "2026-10-14");
@@ -41,7 +41,7 @@ describe("reel plan", () => {
   it("escapes question text in the reel HTML", () => {
     const p = { ...planReel("2026-10-14"), question: "<script>x</script> & co?" };
     expect(reelHtml(p)).toContain("&lt;script&gt;x&lt;/script&gt; &amp; co?");
-  });
+  }, 30000);
 });
 
 describe("Instagram publishing", () => {

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20261219-01",
+    "league": "FBS",
+    "category": "coaches",
+    "difficulty": 1,
+    "question": "Lane Kiffin left Ole Miss for LSU days before the Rebels' first College Football Playoff in 2025. Which Ole Miss defensive coordinator was promoted to head coach and led them past Tulane and Georgia?",
+    "answers": [
+      "Pete Golding",
+      "Charlie Weis Jr.",
+      "Joe Judge",
+      "Kane Wommack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Golding, Nick Saban's defensive coordinator at Alabama from 2018 to 2022, beat Tulane 41-10 and Georgia 39-34 in the Sugar Bowl before Ole Miss fell to Miami in the Fiesta Bowl semifinal.",
+    "source": "https://www.cbssports.com/college-football/news/ole-miss-hires-pete-golding-head-coach-lane-kiffin-lsu"
+  },
+  {
+    "id": "d20261219-02",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "Duke beat Virginia 27-20 in overtime to win the December 2025 ACC Championship Game. Which Blue Devils quarterback, a transfer from Tulane, was named the game's MVP?",
+    "answers": [
+      "Darian Mensah",
+      "Chandler Morris",
+      "Maalik Murphy",
+      "Riley Leonard"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mensah went 19 of 25 for 196 yards and two touchdowns, and the game ended when Virginia's Chandler Morris was intercepted in overtime, giving Duke its first outright ACC title in more than six decades.",
+    "source": "https://en.wikipedia.org/wiki/2025_ACC_Championship_Game"
+  },
+  {
+    "id": "d20261219-03",
+    "league": "NFL",
+    "category": "awards",
+    "difficulty": 1,
+    "question": "Aidan Hutchinson, Dak Prescott and Stefon Diggs were all finalists for the 2025 AP Comeback Player of the Year award. Who won it?",
+    "answers": [
+      "Christian McCaffrey",
+      "Aidan Hutchinson",
+      "Dak Prescott",
+      "Stefon Diggs"
+    ],
+    "correctIndex": 0,
+    "explanation": "McCaffrey, whose 2024 season was wrecked by Achilles tendinitis and a PCL injury, bounced back to be an MVP finalist for San Francisco; Trevor Lawrence was the fifth Comeback finalist.",
+    "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aidan-hutchinson-christian-mccaffrey-dak-prescott-among-finalists-for-comeback-player-of-the-year"
+  },
+  {
+    "id": "d20261219-04",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Which Texas Tech linebacker swept the 2025 Butkus, Bednarik and Nagurski awards?",
+    "answers": [
+      "Jacob Rodriguez",
+      "Ben Roberts",
+      "David Bailey",
+      "Arvell Reese"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rodriguez, a former quarterback who began his college career at Virginia, also won the Lombardi Award and anchored the defense of a Red Raiders team that won its first Big 12 title.",
+    "source": "https://www.on3.com/news/2025-college-football-awards-full-list-of-winners-revealed-biletnikoff-maxwell/"
+  },
+  {
+    "id": "d20261219-05",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Ohio State's Jeremiah Smith and UConn's Skyler Bell were finalists for the 2025 Biletnikoff Award. Who beat them for it?",
+    "answers": [
+      "Makai Lemon",
+      "Carnell Tate",
+      "Eric Singleton Jr.",
+      "Ja'Kobi Lane"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lemon led all Power Four receivers with 1,156 regular-season yards and became USC's second Biletnikoff winner, after Marqise Lee in 2012.",
+    "source": "https://usctrojans.com/news/2025/12/13/football-uscs-makai-lemon-wins-2025-biletnikoff-award"
+  },
+  {
+    "id": "d20261219-06",
+    "league": "NFL",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Myles Garrett was the 2025 AP Defensive Player of the Year. Which of his Browns teammates won AP Defensive Rookie of the Year?",
+    "answers": [
+      "Carson Schwesinger",
+      "Mason Graham",
+      "Abdul Carter",
+      "Jihaad Campbell"
+    ],
+    "correctIndex": 0,
+    "explanation": "Schwesinger, a former UCLA walk-on taken 33rd overall, led all rookies with 146 tackles; Mason Graham was the Browns' first-round pick that year at No. 5.",
+    "source": "https://www.clevelandbrowns.com/news/carson-schwesinger-earns-ap-defensive-rookie-of-the-year"
+  },
+  {
+    "id": "d20261219-07",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Buffalo's James Cook won the 2025 NFL rushing title with 1,621 yards. Who finished second?",
+    "answers": [
+      "Derrick Henry",
+      "Jonathan Taylor",
+      "Bijan Robinson",
+      "De'Von Achane"
+    ],
+    "correctIndex": 0,
+    "explanation": "Henry fell just short of Cook in the final week, with Jonathan Taylor third at 1,585; Cook was the first Bills back to lead the league in rushing in nearly five decades.",
+    "source": "https://www.statmuse.com/nfl/ask/most-rushing-yds-2025"
+  },
+  {
+    "id": "d20261219-08",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 3,
+    "question": "Texas Tech beat BYU 34-7 for its first Big 12 title in December 2025. Which Red Raiders linebacker was named Most Outstanding Player after intercepting Bear Bachmeier twice?",
+    "answers": [
+      "Ben Roberts",
+      "Jacob Rodriguez",
+      "David Bailey",
+      "Romello Height"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both of Roberts' picks came in the second half and set up Tech points, while Nagurski winner Jacob Rodriguez added 13 tackles.",
+    "source": "https://www.yardbarker.com/college_football/articles/texas_tech_lb_ben_roberts_named_most_outstanding_player/s1_17644_43169728"
+  },
+  {
+    "id": "d20261219-09",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 3,
+    "question": "Chicago beat Green Bay 22-16 in overtime in December 2025 on Caleb Williams' 46-yard touchdown to DJ Moore. Who caught Williams' fourth-down touchdown with 24 seconds left in regulation that forced overtime?",
+    "answers": [
+      "Jahdae Walker",
+      "Rome Odunze",
+      "Colston Loveland",
+      "Luther Burden III"
+    ],
+    "correctIndex": 0,
+    "explanation": "Walker, an undrafted rookie, caught the 6-yard score after the Bears recovered an onside kick; in overtime, Packers backup Malik Willis fumbled a fourth-and-1 snap to set up Moore's winner.",
+    "source": "https://www.cbssports.com/nfl/news/bears-stun-packers-22-16-with-improbable-rally-as-williams-finds-moore-for-winning-score-in-ot"
+  },
+  {
+    "id": "d20261219-10",
+    "league": "NFL",
+    "category": "super bowl",
+    "difficulty": 3,
+    "question": "New England's first points of Super Bowl 60 came on a 35-yard Drake Maye touchdown pass early in the fourth quarter, cutting Seattle's lead to 19-7. Who caught it?",
+    "answers": [
+      "Mack Hollins",
+      "Rhamondre Stevenson",
+      "Stefon Diggs",
+      "DeMario Douglas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hollins led the Patriots with 78 receiving yards; Maye's only other touchdown pass went to Rhamondre Stevenson from 7 yards out late in the 29-13 loss.",
+    "source": "https://www.pro-football-reference.com/boxscores/202602080nwe.htm"
+  }
+]
