@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20261220-01",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "Wake Forest beat Miami 34-31 in the December 2026 ACC Championship Game for its first ACC title in 20 years. Who was named the game's MVP?",
+    "answers": [
+      "Gio Lopez",
+      "Darian Mensah",
+      "Mark Fletcher Jr.",
+      "Deuce Lawrence"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lopez threw for 206 yards and two touchdowns and ran for 82 yards and another score, outdueling Miami's Darian Mensah and sending Wake Forest to the College Football Playoff.",
+    "source": "https://abcnews.com/Sports/wireStory/gio-lopez-7-wake-forest-battle-back-beat-138693797"
+  },
+  {
+    "id": "d20261220-02",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "question": "With Jalen Hurts sidelined by blood clots, which quarterback, signed off Dallas's practice squad only weeks earlier, started for Philadelphia in its 39-38 Thanksgiving 2026 comeback win over the Cowboys?",
+    "answers": [
+      "Joe Milton III",
+      "Tanner McKee",
+      "Kenny Pickett",
+      "Dorian Thompson-Robinson"
+    ],
+    "correctIndex": 0,
+    "explanation": "Milton threw three touchdown passes, two of them to DeVonta Smith, and ran for another as the Eagles erased a 21-point third-quarter deficit against the team that had just let him go.",
+    "source": "https://6abc.com/post/joe-milton-has-huge-game-eagles-shock-cowboys/20087926/"
+  },
+  {
+    "id": "d20261220-03",
+    "league": "NFL",
+    "category": "stat line",
+    "difficulty": 1,
+    "question": "Shedeur Sanders completed 30 of 33 passes in a 27-13 Browns win in December 2026, spoiling former Cleveland coach Kevin Stefanski's return. Which team did Stefanski bring to town?",
+    "answers": [
+      "Atlanta Falcons",
+      "Tennessee Titans",
+      "New York Giants",
+      "Pittsburgh Steelers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sanders opened the game 16 for 16, the longest streak to start a game in Browns history, a week after earning his first Offensive Player of the Week award.",
+    "source": "https://www.tsn.ca/nfl/article/browns-sanders-completes-30-of-33-passes-beats-dads-former-team-n1-50774742/"
+  },
+  {
+    "id": "d20261220-04",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Jeremiah Smith ran away with the 2026 Heisman voting, finishing ahead of three quarterback finalists. Who was the runner-up, losing to Smith by only 17 votes in the Far West region?",
+    "answers": [
+      "Devon Dampier",
+      "Gio Lopez",
+      "Darian Mensah",
+      "Gunner Stockton"
+    ],
+    "correctIndex": 0,
+    "explanation": "Utah's Dampier accounted for 45 touchdowns for the unbeaten Big 12 champions and also won the Davey O'Brien Award; Wake Forest's Gio Lopez was third and Miami's Darian Mensah fourth.",
+    "source": "https://heavy.com/sports/college-football/heisman-trophy-voting-results-revaled-after-jeremiah-smith-announcement/"
+  },
+  {
+    "id": "d20261220-05",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Duke's Nate Sheppard and Tennessee's DeSean Bishop were finalists for the 2026 Doak Walker Award. Who beat them for it?",
+    "answers": [
+      "Aiden Flora",
+      "Mark Fletcher Jr.",
+      "Wayne Knight",
+      "Lee Beebe Jr."
+    ],
+    "correctIndex": 0,
+    "explanation": "Flora became the first Iowa State player to win the Doak Walker, leading FBS running backs with 1,714 rushing yards and scoring 17 rushing touchdowns after running for just 111 yards in his first two seasons.",
+    "source": "https://www.flashscore.com/news/aiden-flora-becomes-first-iowa-state-player-to-win-doak-walker-award/OM1zjJpo/"
+  },
+  {
+    "id": "d20261220-06",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 2,
+    "question": "Tampa Bay beat Baltimore 33-32 in December 2026 on a 10-yard touchdown pass from Baker Mayfield on fourth down with no time left. Who caught it?",
+    "answers": [
+      "Cade Otton",
+      "Ted Hurst III",
+      "Jalen McMillan",
+      "Bucky Irving"
+    ],
+    "correctIndex": 0,
+    "explanation": "Otton's fingertip catch in the back corner was the first walk-off touchdown pass with time expired in regulation in Buccaneers history; rookie Ted Hurst III caught two of Mayfield's other three touchdown passes.",
+    "source": "https://www.wusf.org/text/sports/2026-12-13/bucs-td-pass-on-final-play-beats-ravens-33-32-and-keeps-slim-playoff-hopes-alive"
+  },
+  {
+    "id": "d20261220-07",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 2,
+    "question": "Chicago beat Detroit 39-35 on Thanksgiving 2026 with a 6-yard touchdown pass from Caleb Williams with 3 seconds left. Who caught it?",
+    "answers": [
+      "Rome Odunze",
+      "DJ Moore",
+      "Colston Loveland",
+      "Luther Burden III"
+    ],
+    "correctIndex": 0,
+    "explanation": "It was Chicago's first lead of the game after trailing by 11 midway through the fourth quarter, and it wasted a 205-yard, three-touchdown day from Lions running back Jahmyr Gibbs.",
+    "source": "https://abc7chicago.com/post/caleb-williams-td-pass-3-seconds-left-gives-bears-39-35-win-lions/20086955/"
+  },
+  {
+    "id": "d20261220-08",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 3,
+    "question": "Unbeaten Utah won its first Big 12 title in December 2026, beating Texas Tech 34-33 on Devon Dampier's late touchdown pass to Wayshawn Parker. How many points did the Utes trail by before rallying?",
+    "answers": [
+      "19",
+      "14",
+      "17",
+      "24"
+    ],
+    "correctIndex": 0,
+    "explanation": "Utah was down 33-14 before Dampier, who threw for 401 yards and four touchdowns, led the comeback; the go-ahead score in the final seconds gave the Utes their first lead of the night.",
+    "source": "https://clutchpoints.com/ncaa-football/utah-football-news-utes-somehow-erase-19-point-deficit-win-big-12-championship-over-texas-tech"
+  },
+  {
+    "id": "d20261220-09",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 3,
+    "question": "Sam Darnold threw five touchdown passes on just 18 attempts in Seattle's 38-10 rout of the Giants in December 2026. Who caught the first one, a 6-yard shovel pass?",
+    "answers": [
+      "Zach Charbonnet",
+      "Cooper Kupp",
+      "AJ Barner",
+      "Jaxon Smith-Njigba"
+    ],
+    "correctIndex": 0,
+    "explanation": "Charbonnet's score came right after a blocked punt; Kupp caught a batted ball for the second touchdown, and Smith-Njigba caught the last three, all in the second half, including an 89-yarder.",
+    "source": "https://komonews.com/sports/seahawks/jaxon-smith-njigba-catches-3-of-sam-darnolds-5-td-passes-as-seahawks-rout-giants-38-10"
+  },
+  {
+    "id": "d20261220-10",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 3,
+    "question": "Two fumbles were returned for touchdowns in Indiana's 31-21 win over UCLA in the December 2026 Big Ten Championship Game. Which UCLA linebacker stripped Josh Hoover and scored on the longest fumble return in the game's history?",
+    "answers": [
+      "Sammy Omosigho",
+      "Isaiah Jones",
+      "Wayne Knight",
+      "Landon Ellis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Omosigho's scoop-and-score gave UCLA the first points, but Indiana's Isaiah Jones answered with a fumble-return touchdown of his own and the Hoosiers won their second straight Big Ten title.",
+    "source": "https://clutchpoints.com/ncaa-football/ucla-football-news-sammy-omosigho-makes-big-ten-championship-history-with-josh-hoover-strip-sack-td"
+  }
+]
