@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20261221-01",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "Seattle erased a 19-7 fourth-quarter deficit and beat Green Bay 28-22 in overtime of the January 2015 NFC Championship Game. Who caught Russell Wilson's 35-yard game-winning touchdown?",
+    "answers": [
+      "Jermaine Kearse",
+      "Doug Baldwin",
+      "Luke Willson",
+      "Marshawn Lynch"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wilson found Kearse deep on Seattle's first possession of overtime, sending the Seahawks to a second straight Super Bowl.",
+    "source": "https://www.si.com/nfl/2015/01/19/seahawks-packers-jermaine-kearse-td-video-nfc-championship"
+  },
+  {
+    "id": "d20261221-02",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "Kansas City fell behind 24-0 early in the second quarter of a January 2020 divisional-round game, then rallied to win 51-31. Which team did the Chiefs beat?",
+    "answers": [
+      "Houston Texans",
+      "Tennessee Titans",
+      "Buffalo Bills",
+      "Baltimore Ravens"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Chiefs scored touchdowns on a postseason-record seven straight drives, with Travis Kelce and Damien Williams scoring three times each, despite 388 passing yards from Houston's Deshaun Watson.",
+    "source": "https://www.boston.com/sports/nfl/2020/01/12/chiefs-rally-from-24-0-hole-to-beat-texans-51-31-in-playoffs"
+  },
+  {
+    "id": "d20261221-03",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Denver opened the 2013 NFL season with a 49-27 rout in which Peyton Manning tied the league mark with seven scoring throws. Who was the opponent?",
+    "answers": [
+      "Baltimore Ravens",
+      "Pittsburgh Steelers",
+      "New England Patriots",
+      "Indianapolis Colts"
+    ],
+    "correctIndex": 0,
+    "explanation": "Manning threw for 462 yards against the defending Super Bowl champions, with Wes Welker, Julius Thomas and Demaryius Thomas each catching two of the touchdowns.",
+    "source": "https://www.nfl.com/news/manning-ties-nfl-record-as-broncos-stomp-ravens-0ap1000000239020"
+  },
+  {
+    "id": "d20261221-04",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "question": "With Aaron Rodgers resting after Green Bay clinched the NFC's top seed, which backup threw for 480 yards and six scores in a 45-41 win over Detroit on New Year's Day 2012?",
+    "answers": [
+      "Matt Flynn",
+      "Graham Harrell",
+      "Scott Tolzien",
+      "Brett Hundley"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both numbers were Packers single-game records at the time, and the performance helped Flynn land a free-agent deal with Seattle that spring.",
+    "source": "https://www.nfl.com/news/flynn-throws-6-tds-packers-beat-lions-45-41-09000d5d825a3af4"
+  },
+  {
+    "id": "d20261221-05",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 2,
+    "question": "In Miami's 70-20 win over Denver in September 2023, rookie De'Von Achane scored four touchdowns. Which Dolphins teammate also scored four?",
+    "answers": [
+      "Raheem Mostert",
+      "Tyreek Hill",
+      "Jaylen Waddle",
+      "Jeff Wilson Jr."
+    ],
+    "correctIndex": 0,
+    "explanation": "They became the first teammates to each score four touchdowns from scrimmage in the same game, as Miami piled up 726 total yards.",
+    "source": "https://global.espn.com/nfl/story/_/id/38481606/miami-dolphins-score-70-points-vs-broncos-record-day"
+  },
+  {
+    "id": "d20261221-06",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "Jared Goff's 40-yard touchdown pass just after the two-minute warning gave the Rams the winning points in their 54-51 Monday night win over Kansas City in November 2018. Who caught it?",
+    "answers": [
+      "Gerald Everett",
+      "Robert Woods",
+      "Brandin Cooks",
+      "Josh Reynolds"
+    ],
+    "correctIndex": 0,
+    "explanation": "The tight end's score capped a wild night in which Rams pass rusher Samson Ebukam returned both a Patrick Mahomes fumble and an interception for touchdowns.",
+    "source": "https://www.therams.com/news/game-recap-rams-hold-on-to-defeat-chiefs-54-51"
+  },
+  {
+    "id": "d20261221-07",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 2,
+    "question": "Minnesota moved up one spot, from No. 11 to No. 10, to draft J.J. McCarthy in the 2024 NFL Draft. Which team did the Vikings trade with?",
+    "answers": [
+      "New York Jets",
+      "Jacksonville Jaguars",
+      "Houston Texans",
+      "Las Vegas Raiders"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Vikings sent Nos. 11, 129 and 157 to the Jets for Nos. 10 and 203, then traded up again later that night with Jacksonville to No. 17 for Dallas Turner.",
+    "source": "https://www.nfl.com/news/vikings-trade-up-to-select-michigan-qb-j-j-mccarthy-with-no-10-pick-in-2024-nfl-draft-jets-receive-three-picks"
+  },
+  {
+    "id": "d20261221-08",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "question": "C.J. Stroud's 470-yard day against Tampa Bay in November 2023 broke the single-game passing mark for a first-year player at the time. Who had held it with 433?",
+    "answers": [
+      "Andrew Luck",
+      "Cam Newton",
+      "Justin Herbert",
+      "Jameis Winston"
+    ],
+    "correctIndex": 0,
+    "explanation": "Luck threw for 433 yards in a 23-20 Colts win over Miami in Week 9 of 2012; Stroud's record day came exactly 11 seasons later, also in Week 9, in a 39-37 Texans win.",
+    "source": "https://www.cbssports.com/nfl/news/texans-rookie-qb-c-j-stroud-breaks-nfl-rookie-single-game-passing-yards-record-with-470-in-win-vs-bucs"
+  },
+  {
+    "id": "d20261221-09",
+    "league": "NFL",
+    "category": "stat line",
+    "difficulty": 3,
+    "question": "Tyreek Hill led the NFL with 1,799 receiving yards in 2023. Who finished second, just 50 yards behind him?",
+    "answers": [
+      "CeeDee Lamb",
+      "Amon-Ra St. Brown",
+      "Puka Nacua",
+      "A.J. Brown"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lamb had 1,749 yards for Dallas, while St. Brown (1,515), Nacua (1,486) and A.J. Brown (1,456) rounded out the top five.",
+    "source": "https://sports.yahoo.com/2023-nfl-receiving-leaders-yardage-180019125.html"
+  },
+  {
+    "id": "d20261221-10",
+    "league": "NFL",
+    "category": "stat line",
+    "difficulty": 3,
+    "question": "Josh Allen won the 2024 MVP without a 1,000-yard receiver. Who led the Bills in receiving yards that season with 821?",
+    "answers": [
+      "Khalil Shakir",
+      "Keon Coleman",
+      "Dalton Kincaid",
+      "Amari Cooper"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shakir caught 76 passes for 821 yards, well ahead of rookie Keon Coleman's 556, as Allen spread the ball across a deep but star-free receiving corps.",
+    "source": "https://www.statscrew.com/football/stats/t-BUF/y-2024"
+  }
+]
