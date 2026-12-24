@@ -1,0 +1,112 @@
+[
+  {
+    "id": "d20261224-01",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "With Jay Cutler hurt, Chicago turned to third-stringer Caleb Hanie in the January 2011 NFC Championship Game. Which Packers defensive lineman intercepted Hanie and ran it back 18 yards for a fourth-quarter touchdown?",
+    "answers": ["B.J. Raji", "Cullen Jenkins", "Ryan Pickett", "Clay Matthews"],
+    "correctIndex": 0,
+    "explanation": "Raji's score put Green Bay up 21-7, and rookie Sam Shields sealed the 21-14 win with his second interception of the day on the Bears' final drive.",
+    "source": "https://www.pro-football-reference.com/boxscores/201101230chi.htm"
+  },
+  {
+    "id": "d20261224-02",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "Unbeaten Alabama trailed Auburn 21-20 late in the November 2009 Iron Bowl before Greg McElroy threw a 4-yard touchdown pass with 1:24 left. Who caught it?",
+    "answers": ["Roy Upchurch", "Julio Jones", "Trent Richardson", "Colin Peek"],
+    "correctIndex": 0,
+    "explanation": "Julio Jones caught four passes on the 15-play, 79-yard drive, and the 26-21 win kept the Crimson Tide on course for the national title.",
+    "source": "https://auburntigers.com/news/2009/11/27/Auburn_Falls_26_21_To_Alabama_In_Annual_Iron_Bowl"
+  },
+  {
+    "id": "d20261224-03",
+    "league": "FBS",
+    "category": "championships",
+    "difficulty": 1,
+    "question": "Cal finished the 2004 regular season 10-1 but slipped in the final BCS standings and lost a Rose Bowl berth. Which team passed the Golden Bears and took that spot?",
+    "answers": ["Texas", "Michigan", "Utah", "Auburn"],
+    "correctIndex": 0,
+    "explanation": "Mack Brown openly lobbied voters for Texas, and Cal, whose only loss had come 23-17 at USC, fell to the Holiday Bowl and lost to Texas Tech.",
+    "source": "https://www.si.com/college/cal/best-of/top-50-cal-sports-moments-no-39-bcs-b-s-2004-01hz3287ajdv"
+  },
+  {
+    "id": "d20261224-04",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "question": "J.J. Watt led the NFL with 20.5 sacks in 2012. Who finished just one sack behind him?",
+    "answers": ["Aldon Smith", "Von Miller", "Cameron Wake", "Clay Matthews"],
+    "correctIndex": 0,
+    "explanation": "The 49ers' Smith had 19.5 in his second season, and Denver's Von Miller was third with 18.5.",
+    "source": "https://www.pro-football-reference.com/years/2012/leaders.htm"
+  },
+  {
+    "id": "d20261224-05",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "question": "Who led the NFL in receiving yards in 2013?",
+    "answers": ["Josh Gordon", "Calvin Johnson", "Antonio Brown", "Demaryius Thomas"],
+    "correctIndex": 0,
+    "explanation": "Cleveland's Gordon had 1,646 yards despite a two-game suspension to open the season, including back-to-back games of 237 and 261 yards.",
+    "source": "https://www.espn.com/blog/statsinfo/post/_/id/94524/gordon-a-huge-loss-for-browns"
+  },
+  {
+    "id": "d20261224-06",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "Baylor stunned BCS No. 1 Kansas State 52-24 in November 2012, the program's first win over a top-ranked team. Which quarterback, Robert Griffin III's successor, led the Bears?",
+    "answers": ["Nick Florence", "Bryce Petty", "Seth Russell", "Robert Griffin III"],
+    "correctIndex": 0,
+    "explanation": "Florence threw two touchdown passes, and Lache Seastrunk ran for 185 yards, including an 80-yard score, as Baylor knocked the Wildcats out of the BCS title race.",
+    "source": "https://www.cbsnews.com/texas/news/baylor-beats-k-state-52-24-to-upset-bcs"
+  },
+  {
+    "id": "d20261224-07",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "Case Keenum's Houston team was 12-0 and a win away from a BCS bid when it lost the December 2011 Conference USA Championship Game 49-28. Which team beat the Cougars?",
+    "answers": ["Southern Miss", "Marshall", "UCF", "East Carolina"],
+    "correctIndex": 0,
+    "explanation": "Southern Miss utility back Tracy Lampley was named the game's MVP, and Houston missed out on what would have been its first BCS bowl.",
+    "source": "https://en.wikipedia.org/wiki/2011_Conference_USA_Football_Championship_Game"
+  },
+  {
+    "id": "d20261224-08",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "question": "In his first playoff start, a 45-31 divisional-round win over Green Bay in January 2013, Colin Kaepernick set the NFL single-game rushing record for a quarterback. How many yards did he run for?",
+    "answers": ["181", "173", "163", "192"],
+    "correctIndex": 0,
+    "explanation": "Kaepernick broke Michael Vick's quarterback mark of 173 yards, ran for two touchdowns and also threw for 263 yards and two more scores.",
+    "source": "https://sports.yahoo.com/49ers-kaepernick-makes-qb-history-064009850--nfl.html"
+  },
+  {
+    "id": "d20261224-09",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Andrew Luck broke Cam Newton's NFL rookie record for passing yards in Week 16 of 2012. What total did Luck finish the regular season with?",
+    "answers": ["4,374", "4,183", "4,051", "4,522"],
+    "correctIndex": 0,
+    "explanation": "Luck passed Newton's 4,051 against Kansas City in a playoff-clinching 20-13 win, then added 191 more yards in the season finale.",
+    "source": "https://profootballhof.com/news/2013/01/news-luck-s-record"
+  },
+  {
+    "id": "d20261224-10",
+    "league": "FBS",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Oregon's Kenjon Barner set a school single-game rushing record in a 62-51 win at USC in November 2012. How many yards did he run for?",
+    "answers": ["321", "296", "288", "347"],
+    "correctIndex": 0,
+    "explanation": "Barner scored five touchdowns, and his total was the most rushing yards any opponent had ever gained against USC, breaking LaMichael James's Oregon record in the process.",
+    "source": "https://www.espn.com/ncf/recap?id=323080030"
+  }
+]
