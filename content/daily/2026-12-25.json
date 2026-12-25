@@ -1,0 +1,192 @@
+[
+  {
+    "id": "d20261225-01",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "tags": [
+      "AFC North"
+    ],
+    "question": "Pittsburgh drafted Kenny Pickett 20th overall in 2022, but which veteran started the Steelers' first four games that season?",
+    "answers": [
+      "Mitch Trubisky",
+      "Mason Rudolph",
+      "Joshua Dobbs",
+      "Devlin Hodges"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trubisky was benched at halftime of a Week 4 loss to the Jets, and Pickett took over as the starter from Week 5 on.",
+    "source": "https://africa.espn.com/nfl/story/_/id/34711947/pittsburgh-steelers-rookie-kenny-pickett-replaces-mitch-trubisky-qb"
+  },
+  {
+    "id": "d20261225-02",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "tags": [
+      "AFC North"
+    ],
+    "question": "Deshaun Watson was suspended for the first 11 games of the 2022 season. Which quarterback started all 11 for Cleveland?",
+    "answers": [
+      "Jacoby Brissett",
+      "Joshua Dobbs",
+      "Kellen Mond",
+      "Case Keenum"
+    ],
+    "correctIndex": 0,
+    "explanation": "Brissett went 4-7 as the fill-in before Watson returned in Week 13 at Houston, his former team.",
+    "source": "https://www.si.com/nfl/2022/11/28/jacoby-brissett-browns-starter"
+  },
+  {
+    "id": "d20261225-03",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 1,
+    "tags": [
+      "AFC North"
+    ],
+    "question": "Cincinnati took Ja'Marr Chase fifth overall in 2021 over the offensive tackle many expected it to draft to protect Joe Burrow. Which tackle went two picks later to Detroit?",
+    "answers": [
+      "Penei Sewell",
+      "Rashawn Slater",
+      "Christian Darrisaw",
+      "Alijah Vera-Tucker"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Bengals reunited Burrow with his LSU target, and Chase won Offensive Rookie of the Year while Sewell became a cornerstone tackle in Detroit.",
+    "source": "https://www.cbssports.com/nfl/news/why-bengals-picking-jamarr-chase-over-penei-sewell-was-a-watershed-moment-in-nfl-history"
+  },
+  {
+    "id": "d20261225-04",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "tags": [
+      "AFC North"
+    ],
+    "question": "When Ben Roethlisberger hurt his knee at St. Louis in September 2015, which veteran quarterback replaced him and started Pittsburgh's next three games?",
+    "answers": [
+      "Michael Vick",
+      "Landry Jones",
+      "Bruce Gradkowski",
+      "Byron Leftwich"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vick left his third start, against Arizona, with a hamstring injury, and Landry Jones came on to throw two touchdown passes in a 25-13 win.",
+    "source": "https://www.nfl.com/news/mike-tomlin-big-ben-to-be-out-for-a-number-of-weeks-0ap3000000540941"
+  },
+  {
+    "id": "d20261225-05",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 2,
+    "tags": [
+      "AFC North"
+    ],
+    "question": "Joe Flacco threw three first-half touchdown passes in Super Bowl 47. Who caught the 1-yarder in the second quarter that made it 14-3?",
+    "answers": [
+      "Dennis Pitta",
+      "Anquan Boldin",
+      "Ed Dickson",
+      "Vonta Leach"
+    ],
+    "correctIndex": 0,
+    "explanation": "Boldin caught the opening 13-yard score and Jacoby Jones the 56-yarder before halftime, and Flacco was named the game's MVP.",
+    "source": "https://www.pro-football-reference.com/super-bowl/xlvii.htm"
+  },
+  {
+    "id": "d20261225-06",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "tags": [
+      "AFC North"
+    ],
+    "question": "Derek Anderson made the Pro Bowl for the 10-6 Browns in 2007 after taking over in the opener, a 34-7 loss to Pittsburgh. Which starter was pulled that day and traded to Seattle days later?",
+    "answers": [
+      "Charlie Frye",
+      "Brady Quinn",
+      "Ken Dorsey",
+      "Trent Dilfer"
+    ],
+    "correctIndex": 0,
+    "explanation": "Frye was 4-for-10 with an interception and five sacks before Romeo Crennel benched him in the second quarter. Cleveland got a sixth-round pick from Seattle for him.",
+    "source": "https://nfl.com/_amp/browns-trade-frye-to-seahawks-09000d5d80240af5"
+  },
+  {
+    "id": "d20261225-07",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 2,
+    "tags": [
+      "AFC North"
+    ],
+    "question": "Cincinnati led Pittsburgh 16-15 in the final two minutes of the January 2016 wild-card game when which Bengal lost a fumble that Ryan Shazier forced?",
+    "answers": [
+      "Jeremy Hill",
+      "Giovani Bernard",
+      "AJ McCarron",
+      "Tyler Eifert"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Steelers recovered, and penalties on Vontaze Burfict and Adam Jones moved them into position for the winning score in an 18-16 victory.",
+    "source": "https://www.nfl.com/news/jeremy-hill-there-is-no-running-from-playoff-fumble-0ap3000000663110"
+  },
+  {
+    "id": "d20261225-08",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "tags": [
+      "AFC North"
+    ],
+    "question": "Browns left tackle Joe Thomas's streak of consecutive offensive snaps ended with a triceps injury in October 2017. How many straight snaps had he played?",
+    "answers": [
+      "10,363",
+      "9,846",
+      "11,108",
+      "10,712"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thomas had not missed a snap since being drafted third overall in 2007. The torn triceps ended his season, and he retired the following March.",
+    "source": "https://africa.espn.com/nfl/story/_/id/21115903/injury-ends-cleveland-browns-tackle-joe-thomas-snap-streak-10363"
+  },
+  {
+    "id": "d20261225-09",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 3,
+    "tags": [
+      "AFC North"
+    ],
+    "question": "Cincinnati took A.J. Green fourth overall in 2011, then drafted TCU quarterback Andy Dalton in the second round. With which overall pick?",
+    "answers": [
+      "35th",
+      "33rd",
+      "42nd",
+      "49th"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dalton and Green both started as rookies and led the Bengals to the playoffs that season, the first of five straight postseason trips.",
+    "source": "https://gofrogs.com/news/2011/4/29/Dalton_Drafted_By_Cincinnati_With_35th_Selection"
+  },
+  {
+    "id": "d20261225-10",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 3,
+    "tags": [
+      "AFC North"
+    ],
+    "question": "Lamar Jackson led the NFL with 36 touchdown passes in his 2019 MVP season. Which Raven caught 10 of them, the most of any tight end in the league?",
+    "answers": [
+      "Mark Andrews",
+      "Hayden Hurst",
+      "Nick Boyle",
+      "Marquise Brown"
+    ],
+    "correctIndex": 0,
+    "explanation": "Andrews turned 64 catches into 852 yards and earned his first Pro Bowl, tying the Rams' Cooper Kupp for second in the NFL in touchdown receptions.",
+    "source": "https://en.wikipedia.org/wiki/Mark_Andrews_(American_football)"
+  }
+]
