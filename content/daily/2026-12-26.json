@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20261226-01",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 1,
+    "question": "Which wide receiver did Oakland take No. 7 overall in the 2009 NFL Draft, three picks before Michael Crabtree went to San Francisco?",
+    "answers": [
+      "Darrius Heyward-Bey",
+      "Jeremy Maclin",
+      "Percy Harvin",
+      "Hakeem Nicks"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Raiders stunned the room by picking the speedy Maryland receiver over Crabtree, who went 10th to the 49ers; Jeremy Maclin went 19th to Philadelphia.",
+    "source": "https://www.nfl.com/_amp/shocker-at-no-7-raiders-bypass-crabtree-for-maryland-wr-heyward-09000d5d80ffab4b"
+  },
+  {
+    "id": "d20261226-02",
+    "league": "FBS",
+    "category": "big moments",
+    "difficulty": 1,
+    "question": "Kenny Pickett's famous 58-yard 'fake slide' touchdown run came in the December 2021 ACC Championship Game. Which team did Pitt beat that night?",
+    "answers": [
+      "Wake Forest",
+      "Clemson",
+      "NC State",
+      "Miami"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pickett faked a slide, froze the Demon Deacons' defense and ran it in on Pitt's opening drive of a 45-21 win; Wake Forest coach Dave Clawson afterward asked the NCAA to review rules on fake slides.",
+    "source": "https://www.espn.com/college-football/story/_/id/32794482/wake-forest-coach-dave-clawson-says-ncaa-review-rules-fake-slides-following-td-pitt-qb-kenny-pickett"
+  },
+  {
+    "id": "d20261226-03",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "Michigan State beat Iowa 16-13 in the December 2015 Big Ten Championship Game on a 22-play drive. Which running back stretched the ball over the goal line for the winning 2-yard touchdown?",
+    "answers": [
+      "LJ Scott",
+      "Madre London",
+      "Gerald Holmes",
+      "Delton Williams"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 82-yard march ate 9:04 of clock, and Scott's second-effort reach with 27 seconds left sent the Spartans to the College Football Playoff.",
+    "source": "https://en.wikipedia.org/wiki/2015_Big_Ten_Football_Championship_Game"
+  },
+  {
+    "id": "d20261226-04",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "Trevor Lawrence threw four first-half interceptions before Jacksonville rallied from 27-0 down to beat the Chargers 31-30 in the January 2023 wild-card round. Which Chargers cornerback picked him off three times?",
+    "answers": [
+      "Asante Samuel Jr.",
+      "Michael Davis",
+      "Bryce Callahan",
+      "Derwin James"
+    ],
+    "correctIndex": 0,
+    "explanation": "Samuel became the first player in NFL history with three interceptions in the first half of a playoff game, but the Jaguars still came all the way back from 27-0.",
+    "source": "https://www.cbssports.com/nfl/news/2023-nfl-playoffs-chargers-asante-samuel-jr-makes-history-in-first-half-of-wild-card-game-vs-jaguars"
+  },
+  {
+    "id": "d20261226-05",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 2,
+    "question": "Minnesota made a much-debated reach at No. 12 in the 2011 NFL Draft, taking which passer as the fourth quarterback off the board?",
+    "answers": [
+      "Christian Ponder",
+      "Andy Dalton",
+      "Colin Kaepernick",
+      "Ryan Mallett"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ponder was the fourth quarterback taken in a draft remembered for its quarterback reaches: Locker went eighth to Tennessee, and Jacksonville traded up to No. 10 for Gabbert.",
+    "source": "https://www.cbsnews.com/minnesota/news/vikings-take-qb-christian-ponder-with-12th-overall-pick"
+  },
+  {
+    "id": "d20261226-06",
+    "league": "FBS",
+    "category": "iconic plays",
+    "difficulty": 2,
+    "question": "In Ole Miss's 43-37 win at No. 2 Alabama in September 2015, a muffed snap forced Chad Kelly into a desperation heave that deflected for a 66-yard touchdown. Which Rebel caught it?",
+    "answers": [
+      "Quincy Adeboyejo",
+      "Laquon Treadwell",
+      "Cody Core",
+      "Evan Engram"
+    ],
+    "correctIndex": 0,
+    "explanation": "The ball bounced off Laquon Treadwell's fingertips and into Adeboyejo's hands for a 24-10 third-quarter lead, as Ole Miss beat Alabama for the second straight year.",
+    "source": "https://olemisssports.com/news/2015/9/20/Rebels_Make_History_Beating_Alabama_Again"
+  },
+  {
+    "id": "d20261226-07",
+    "league": "FBS",
+    "category": "championships",
+    "difficulty": 2,
+    "question": "Michigan beat Washington 34-13 in the January 2024 national title game after a first-quarter blitz of touchdown runs of 41 and 46 yards. Who broke both of them?",
+    "answers": [
+      "Donovan Edwards",
+      "Blake Corum",
+      "Kalel Mullings",
+      "J.J. McCarthy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Edwards had averaged about 28 rushing yards a game that season with a longest carry of just 22 yards before breaking both long scores within the opening quarter.",
+    "source": "https://www.espn.com/college-football/story/_/id/39270343/donovan-edwards-michigan-college-football-national-champions"
+  },
+  {
+    "id": "d20261226-08",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 3,
+    "question": "Denver traded up from No. 31 to No. 26 in the 2016 NFL Draft to select Memphis quarterback Paxton Lynch. Which team did the Broncos trade with?",
+    "answers": [
+      "Seattle Seahawks",
+      "Green Bay Packers",
+      "Pittsburgh Steelers",
+      "Kansas City Chiefs"
+    ],
+    "correctIndex": 0,
+    "explanation": "The defending champions sent Seattle the 31st pick plus a third-rounder, No. 94 overall, to move up five spots for Lynch.",
+    "source": "https://africa.espn.com/nfl/draft2016/story/_/id/15424378/denver-broncos-trade-seattle-seahawks-select-paxton-lynch-no-26-pick-nfl-draft"
+  },
+  {
+    "id": "d20261226-09",
+    "league": "NFL",
+    "category": "iconic plays",
+    "difficulty": 3,
+    "question": "Justin Jefferson's one-handed 32-yard catch on fourth-and-18 kept Minnesota alive in its 33-30 overtime win at Buffalo in November 2022. Which Bills defensive back was covering him?",
+    "answers": [
+      "Cam Lewis",
+      "Dane Jackson",
+      "Kaiir Elam",
+      "Christian Benford"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jefferson ripped the ball away from Lewis, who later said he just had to knock it down; Jefferson finished the day with a career-high 193 receiving yards.",
+    "source": "https://sportskeeda.com/nfl/news-justin-jefferson-s-showstopping-one-handed-catch-bills-cb-rueing-play"
+  },
+  {
+    "id": "d20261226-10",
+    "league": "FBS",
+    "category": "iconic plays",
+    "difficulty": 3,
+    "question": "Facing fourth-and-25 in overtime at Ole Miss in November 2015, Arkansas tight end Hunter Henry flipped a blind backward lateral after catching a pass. Which Razorback scooped it up and ran for the first down?",
+    "answers": [
+      "Alex Collins",
+      "Rawleigh Williams III",
+      "Kody Walker",
+      "Drew Morgan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Collins picked the ball up on the bounce for a 31-yard gain, and Arkansas went on to win 53-52 when Brandon Allen leapt into the end zone on a two-point run.",
+    "source": "https://global.espn.com/blog/sec/post/_/id/110138/hog-and-ladder-how-arkansas-pulled-off-the-4th-and-25-conversion"
+  }
+]
