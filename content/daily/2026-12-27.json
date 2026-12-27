@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20261227-01",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "Brock Purdy hurt his elbow in the first quarter of San Francisco's 31-7 loss at Philadelphia in the January 2023 NFC Championship Game. Which quarterback replaced him, only to leave with a concussion in the third quarter?",
+    "answers": [
+      "Josh Johnson",
+      "C.J. Beathard",
+      "Brandon Allen",
+      "Sam Darnold"
+    ],
+    "correctIndex": 0,
+    "explanation": "Johnson was San Francisco's fourth quarterback of the season after Trey Lance and Jimmy Garoppolo went down; once Ndamukong Suh's hit knocked him out, an injured Purdy had to return and could barely throw.",
+    "source": "https://global.espn.com/nfl/story/_/id/35553068/49ers-turn-4th-qb-josh-johnson-brock-purdy-hurts-elbow"
+  },
+  {
+    "id": "d20261227-02",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 1,
+    "question": "Aaron Rodgers tore his Achilles four snaps into his Jets debut against Buffalo in September 2023. Which quarterback came in and played the rest of New York's 22-16 overtime win?",
+    "answers": [
+      "Zach Wilson",
+      "Tim Boyle",
+      "Trevor Siemian",
+      "Mike White"
+    ],
+    "correctIndex": 0,
+    "explanation": "Wilson, the No. 2 pick in 2021, took over less than four minutes into the game, and the Jets won when undrafted rookie Xavier Gipson returned a punt 65 yards in overtime.",
+    "source": "https://www.espn.com/nfl/recap/_/gameId/401547352"
+  },
+  {
+    "id": "d20261227-03",
+    "league": "FBS",
+    "category": "records",
+    "difficulty": 1,
+    "question": "Kyle McCord led the FBS with 4,779 passing yards in 2024, his first season after transferring from Ohio State. Which school was he playing for?",
+    "answers": [
+      "Syracuse",
+      "Louisville",
+      "Boston College",
+      "Pittsburgh"
+    ],
+    "correctIndex": 0,
+    "explanation": "McCord threw for 453 yards and five touchdowns in a 52-35 Holiday Bowl win over Washington State, passing Deshaun Watson's ACC single-season passing yards record.",
+    "source": "https://abcnews.go.com/Sports/wireStory/syracuses-kyle-mccord-breaks-deshaun-watsons-acc-single-117160263"
+  },
+  {
+    "id": "d20261227-04",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 2,
+    "question": "Drew Brees (5,476) and Tom Brady (5,235) both topped 5,000 passing yards in 2011. Which quarterback joined them that season, making it the first year with three 5,000-yard passers?",
+    "answers": [
+      "Matthew Stafford",
+      "Eli Manning",
+      "Aaron Rodgers",
+      "Philip Rivers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stafford threw for 5,038 yards for Detroit, while Eli Manning just missed with 4,933 on his way to winning Super Bowl 46.",
+    "source": "https://www.pro-football-reference.com/leaders/pass_yds_single_season.htm"
+  },
+  {
+    "id": "d20261227-05",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "question": "Green Bay released Aaron Jones in March 2024 on the same day it agreed to terms with which free-agent running back, the 2022 NFL rushing champion?",
+    "answers": [
+      "Josh Jacobs",
+      "Saquon Barkley",
+      "Derrick Henry",
+      "Tony Pollard"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jacobs, whose fifth-year option the Raiders had declined, led the NFL with 1,653 rushing yards in 2022 and left Las Vegas for a four-year deal with the Packers.",
+    "source": "https://sports.yahoo.com/josh-jacobs-packers-reportedly-agree-on-deal-180933466.html"
+  },
+  {
+    "id": "d20261227-06",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "DeVonta Smith's 215 receiving yards headlined Alabama's 52-24 rout of Ohio State to finish the 2020 season. Which Tide player took the title game's top defensive honor?",
+    "answers": [
+      "Christian Barmore",
+      "Patrick Surtain II",
+      "Dylan Moses",
+      "Christian Harris"
+    ],
+    "correctIndex": 0,
+    "explanation": "The defensive tackle had five tackles, two tackles for loss and a sack; New England drafted him in the second round three months later.",
+    "source": "https://global.espn.com/college-football/story/_/id/43184284/who-won-college-football-playoff-national-championship-mvp-all-winners-list"
+  },
+  {
+    "id": "d20261227-07",
+    "league": "FBS",
+    "category": "college careers",
+    "difficulty": 2,
+    "question": "Tyler Shough finished his college career at Louisville in 2024 after three injury-hit seasons at Texas Tech. Which school did he quarterback to a 31-24 win over USC in the December 2020 Pac-12 Championship Game?",
+    "answers": [
+      "Oregon",
+      "Washington",
+      "Oregon State",
+      "Arizona State"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shough took over as Oregon's starter after backing up Justin Herbert, then broke his collarbone in 2021 and his fibula in 2023 at Texas Tech before New Orleans drafted him 40th overall in 2025.",
+    "source": "https://en.wikipedia.org/wiki/Tyler_Shough"
+  },
+  {
+    "id": "d20261227-08",
+    "league": "NFL",
+    "category": "stat line",
+    "difficulty": 3,
+    "question": "Brock Purdy led the NFL in passer rating in 2023, his first full season as San Francisco's starter. What was his rating?",
+    "answers": [
+      "113.0",
+      "107.4",
+      "109.9",
+      "116.1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Purdy also led the league with 9.6 yards per attempt and a 72.8 QBR as the 49ers reached Super Bowl 58.",
+    "source": "https://nbcsportsbayarea.com/nfl/san-francisco-49ers/four-49ers-led-nfl-key-stats-2023/1689409"
+  },
+  {
+    "id": "d20261227-09",
+    "league": "NFL",
+    "category": "stat line",
+    "difficulty": 3,
+    "question": "Tua Tagovailoa led the NFL in passing yards in 2023. How many did he finish with?",
+    "answers": [
+      "4,624",
+      "4,516",
+      "4,428",
+      "4,737"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tagovailoa won the passing title in his fourth season, throwing to Tyreek Hill, who led the league with 1,799 receiving yards.",
+    "source": "https://www.yardbarker.com/nfl/articles/dolphins_qb_tua_tagovailoa_finishes_2023_regular_season_as_nfls_passing_champion/s1_17086_39788593"
+  },
+  {
+    "id": "d20261227-10",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 3,
+    "question": "Up 17-10 on Washington at halftime of the January 2024 championship, Michigan got the ball right back when a batted Michael Penix Jr. pass was picked off on the first snap of the third quarter. Which Wolverine, later named the game's top defender, made the interception?",
+    "answers": [
+      "Will Johnson",
+      "Mike Sainristil",
+      "Junior Colson",
+      "Kris Jenkins"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sophomore cornerback picked off a pass that was batted his way with Michigan up 17-10, and Michigan's defense held Penix and Washington without a touchdown in the second half.",
+    "source": "https://amp.foxsports.com/stories/college-football/cfp-defensive-mvp-will-johnson-is-just-getting-started-at-michigan"
+  }
+]
