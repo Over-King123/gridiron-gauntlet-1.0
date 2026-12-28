@@ -1,0 +1,112 @@
+[
+  {
+    "id": "d20261228-01",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 1,
+    "question": "A month after winning Super Bowl 56 with the Rams, Von Miller left Los Angeles in free agency. Which team did he sign with?",
+    "answers": ["Buffalo Bills", "Denver Broncos", "Dallas Cowboys", "Kansas City Chiefs"],
+    "correctIndex": 0,
+    "explanation": "Miller agreed to a six-year, $120 million deal with Buffalo in March 2022, just months after the Rams had acquired him from Denver at the 2021 trade deadline.",
+    "source": "https://www.cbssports.com/nfl/news/von-miller-to-bills-former-broncos-rams-pass-rusher-agrees-to-terms-on-six-year-120-million-deal"
+  },
+  {
+    "id": "d20261228-02",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "Bo Nix broke his ankle late in Denver's overtime win over Buffalo in the January 2026 divisional round. Which quarterback started the AFC Championship Game for the Broncos against New England?",
+    "answers": ["Jarrett Stidham", "Zach Wilson", "Sam Ehlinger", "Ben DiNucci"],
+    "correctIndex": 0,
+    "explanation": "Stidham, a former Patriots draft pick, got the start against his old team after Nix was hurt on a keeper in the 33-30 overtime win over the Bills.",
+    "source": "https://www.cbsnews.com/boston/news/jarrett-stidham-denver-broncos-bo-nix-injury-patriots"
+  },
+  {
+    "id": "d20261228-03",
+    "league": "NFL",
+    "category": "awards",
+    "difficulty": 1,
+    "question": "Tom Brady won the AP MVP award for the 2017 season. Who was named AP Offensive Player of the Year?",
+    "answers": ["Todd Gurley", "Antonio Brown", "Le'Veon Bell", "Tom Brady"],
+    "correctIndex": 0,
+    "explanation": "Gurley led the NFL with 2,093 yards from scrimmage and 19 total touchdowns, and Rams teammate Aaron Donald won Defensive Player of the Year the same night.",
+    "source": "https://www.cbssports.com/nfl/news/rams-running-back-todd-gurley-captures-2017-offensive-player-of-the-year-honors"
+  },
+  {
+    "id": "d20261228-04",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 2,
+    "question": "The Rams sent two first-round picks and a fourth-rounder to Jacksonville for Jalen Ramsey in October 2019. Which Pro Bowl cornerback had the Rams traded to Baltimore that same week?",
+    "answers": ["Marcus Peters", "Aqib Talib", "Trumaine Johnson", "Janoris Jenkins"],
+    "correctIndex": 0,
+    "explanation": "Los Angeles shipped Peters to the Ravens for linebacker Kenny Young and a draft pick, then landed Ramsey from the Jaguars to complete an overhaul of its secondary.",
+    "source": "https://www.cbssports.com/nfl/news/jalen-ramsey-trade-grades-rams-complete-cornerback-overhaul-jaguars-finally-move-forward"
+  },
+  {
+    "id": "d20261228-05",
+    "league": "NFL",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Houston cornerback Dunta Robinson was the runner-up for the 2004 AP Defensive Rookie of the Year award. Who beat him for it?",
+    "answers": ["Jonathan Vilma", "Sean Taylor", "DeAngelo Hall", "Tommie Harris"],
+    "correctIndex": 0,
+    "explanation": "Vilma, the Jets' No. 12 overall pick, piled up more than 100 tackles with three interceptions in his first season.",
+    "source": "https://www.pro-football-reference.com/awards/ap-defensive-rookie-of-the-year-award.htm"
+  },
+  {
+    "id": "d20261228-06",
+    "league": "NFL",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Which player won AP Defensive Player of the Year for 2013, one season after being named Defensive Rookie of the Year?",
+    "answers": ["Luke Kuechly", "J.J. Watt", "Richard Sherman", "NaVorro Bowman"],
+    "correctIndex": 0,
+    "explanation": "Carolina's middle linebacker won with 19 of the 50 votes in only his second NFL season.",
+    "source": "https://www.pro-football-reference.com/awards/awards_2013.htm"
+  },
+  {
+    "id": "d20261228-07",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "In howling wind at Buffalo in December 2021, New England beat the Bills 14-10 on Monday Night Football. How many passes did Mac Jones attempt?",
+    "answers": ["3", "7", "11", "1"],
+    "correctIndex": 0,
+    "explanation": "Jones went 2 of 3 for 19 yards while the Patriots ran 46 times for 222 yards, led by Damien Harris's 111.",
+    "source": "https://www.cbssports.com/nfl/news/mac-jones-throws-just-three-passes-in-patriots-victory-over-bills-fewest-by-winning-team-in-last-30-years"
+  },
+  {
+    "id": "d20261228-08",
+    "league": "NFL",
+    "category": "college to pro paths",
+    "difficulty": 3,
+    "question": "Jason Pierre-Paul played only one season at South Florida before the Giants took him 15th overall in 2010. At which Kansas junior college did he play the year before?",
+    "answers": ["Fort Scott Community College", "Hutchinson Community College", "Butler Community College", "Coffeyville Community College"],
+    "correctIndex": 0,
+    "explanation": "Pierre-Paul started at College of the Canyons in California in 2007, had 10.5 sacks at Fort Scott in 2008, then became an All-American at USF in 2009.",
+    "source": "https://en.wikipedia.org/wiki/Jason_Pierre-Paul"
+  },
+  {
+    "id": "d20261228-09",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 3,
+    "question": "Brett Favre's last pass as a Packer was intercepted by Corey Webster in overtime of the frigid January 2008 NFC Championship Game. Which receiver was he throwing to?",
+    "answers": ["Donald Driver", "Greg Jennings", "James Jones", "Koren Robinson"],
+    "correctIndex": 0,
+    "explanation": "Webster's pick came on the second play of overtime, and the Giants turned it into the winning points in a 23-20 victory that sent them to Super Bowl 42.",
+    "source": "https://www.wikiwand.com/en/articles/2007_NFC_Championship_Game"
+  },
+  {
+    "id": "d20261228-10",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "question": "St. Louis' Robert Quinn had 19 sacks in 2013, half a sack short of the NFL lead. Who led the league?",
+    "answers": ["Robert Mathis", "J.J. Watt", "Cameron Wake", "Greg Hardy"],
+    "correctIndex": 0,
+    "explanation": "Mathis's 19.5 sacks set the Colts' single-season record, and he won the Deacon Jones Award as the league's sack leader.",
+    "source": "https://www.pro-football-reference.com/awards/awards_2013.htm"
+  }
+]
