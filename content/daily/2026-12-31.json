@@ -1,0 +1,112 @@
+[
+  {
+    "id": "d20261231-01",
+    "league": "NFL",
+    "category": "trades",
+    "difficulty": 1,
+    "question": "In March 2010, Cleveland traded quarterback Brady Quinn to Denver. Which running back did the Browns get back in the deal?",
+    "answers": ["Peyton Hillis", "Correll Buckhalter", "LaMont Jordan", "Knowshon Moreno"],
+    "correctIndex": 0,
+    "explanation": "Cleveland also got a 2011 sixth-round pick and a 2012 fifth-rounder, and Hillis, a little-used fullback in Denver, became the Browns' lead back that fall.",
+    "source": "https://www.pro-football-reference.com/teams/cle/2010_trades.htm"
+  },
+  {
+    "id": "d20261231-02",
+    "league": "FBS",
+    "category": "championships",
+    "difficulty": 1,
+    "question": "Missouri rose to No. 1 after beating Kansas at Arrowhead Stadium in November 2007, then lost the Big 12 Championship Game a week later. Which team beat the Tigers?",
+    "answers": ["Oklahoma", "Texas", "Texas Tech", "Kansas State"],
+    "correctIndex": 0,
+    "explanation": "Oklahoma won 38-17 in San Antonio, its second win over Chase Daniel's Missouri that season after a 41-31 result in Norman in October.",
+    "source": "https://mutigers.com/news/2007/12/1/oklahoma_upends_tigers_in_big_12_championship"
+  },
+  {
+    "id": "d20261231-03",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 1,
+    "question": "Marques Colston caught 70 passes for 1,038 yards as a New Orleans rookie in 2006 after coming out of Hofstra. In which round of the 2006 draft did the Saints take him?",
+    "answers": ["7th", "5th", "6th", "He went undrafted"],
+    "correctIndex": 0,
+    "explanation": "Colston went 252nd overall, one of the last handful of picks in the draft, and scored eight touchdowns in that rookie season.",
+    "source": "https://en.wikipedia.org/wiki/Marques_Colston"
+  },
+  {
+    "id": "d20261231-04",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "question": "Who led the NFL in sacks in 2008?",
+    "answers": ["DeMarcus Ware", "Joey Porter", "John Abraham", "James Harrison"],
+    "correctIndex": 0,
+    "explanation": "Dallas's Ware had 20 sacks, with Miami's Joey Porter second at 17.5; Pittsburgh's James Harrison, fourth with 16, was named Defensive Player of the Year.",
+    "source": "https://www.pro-football-reference.com/years/2008/leaders.htm"
+  },
+  {
+    "id": "d20261231-05",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "Second-ranked Oregon's 2007 title hopes collapsed when Heisman contender Dennis Dixon went down untouched with a season-ending knee injury in a Thursday night loss. Which team were the Ducks playing?",
+    "answers": ["Arizona", "UCLA", "USC", "Oregon State"],
+    "correctIndex": 0,
+    "explanation": "Dixon had first hurt the knee earlier that month against Arizona State, and Brady Leaf replaced him in the 34-24 loss in Tucson.",
+    "source": "https://en.wikipedia.org/wiki/2007_Oregon_Ducks_football_team"
+  },
+  {
+    "id": "d20261231-06",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "question": "Undrafted Arian Foster led the NFL with 1,616 rushing yards in 2010. Who finished second?",
+    "answers": ["Jamaal Charles", "Michael Turner", "Chris Johnson", "Maurice Jones-Drew"],
+    "correctIndex": 0,
+    "explanation": "Kansas City's Charles ran for 1,467 yards, ahead of Atlanta's Michael Turner (1,371) and Tennessee's Chris Johnson (1,364).",
+    "source": "https://www.pro-football-reference.com/years/2010/leaders.htm"
+  },
+  {
+    "id": "d20261231-07",
+    "league": "FBS",
+    "category": "championships",
+    "difficulty": 2,
+    "question": "Nate Davis and Ball State went 12-0 in the 2008 regular season, then lost the MAC Championship Game 42-24 at Ford Field. Which team beat them?",
+    "answers": ["Buffalo", "Central Michigan", "Western Michigan", "Northern Illinois"],
+    "correctIndex": 0,
+    "explanation": "Turner Gill's Bulls won their first conference title, helped by two third-quarter fumble returns for touchdowns of 92 and 74 yards.",
+    "source": "https://en.wikipedia.org/wiki/2008_MAC_Championship_Game"
+  },
+  {
+    "id": "d20261231-08",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "question": "Kansas City's Larry Johnson set the NFL single-season record for rushing attempts in 2006. How many carries did he have?",
+    "answers": ["416", "398", "404", "427"],
+    "correctIndex": 0,
+    "explanation": "Johnson turned those 416 carries into 1,789 yards and 17 touchdowns, a year after running for 1,750 yards on 336 attempts.",
+    "source": "https://www.pro-football-reference.com/players/J/JohnLa00.htm"
+  },
+  {
+    "id": "d20261231-09",
+    "league": "FBS",
+    "category": "college careers",
+    "difficulty": 3,
+    "question": "Louisville running back Michael Bush broke his right leg early in the third quarter of the Cardinals' 2006 season opener. Which team were they playing?",
+    "answers": ["Kentucky", "Temple", "Miami", "Middle Tennessee"],
+    "correctIndex": 0,
+    "explanation": "Bush already had 124 rushing yards and three touchdowns when he went down, and Louisville went on to win 59-28.",
+    "source": "https://www2.ljworld.com/news/2006/sep/04/bush_breaks_leg_cards_win/"
+  },
+  {
+    "id": "d20261231-10",
+    "league": "NFL",
+    "category": "super bowl",
+    "difficulty": 3,
+    "question": "Terrell Owens played in Super Bowl 39 just seven weeks removed from fracturing his ankle against Dallas. How many receptions did he make in the Eagles' 24-21 loss to New England?",
+    "answers": ["9", "7", "8", "11"],
+    "correctIndex": 0,
+    "explanation": "Owens had 122 receiving yards after surgery that put two screws in the ankle, which had also suffered ligament damage in the December 2004 injury.",
+    "source": "https://www.spokesman.com/stories/2005/feb/07/to-answered-critics"
+  }
+]

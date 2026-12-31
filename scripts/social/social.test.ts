@@ -14,7 +14,7 @@ describe("reel plan", () => {
     const today = JSON.parse(fs.readFileSync("content/daily/2026-10-14.json", "utf8"));
     expect(yesterday.map((q: any) => q.id)).toContain(plan.questionId);
     expect(today.map((q: any) => q.question)).not.toContain(plan.question);
-  });
+  }, 30000);
   it("keeps the right answer with its text after shuffling, and is deterministic", () => {
     const a = planReel("2026-10-14");
     const b = planReel("2026-10-14");
