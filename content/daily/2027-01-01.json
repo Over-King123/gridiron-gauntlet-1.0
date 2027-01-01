@@ -1,0 +1,192 @@
+[
+  {
+    "id": "d20270101-01",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 1,
+    "tags": [
+      "NFC North"
+    ],
+    "question": "Green Bay's 2011 bid for a perfect season ended at 13-0 with a 19-14 loss in Week 15. Which team beat the Packers?",
+    "answers": [
+      "Kansas City Chiefs",
+      "New York Giants",
+      "Detroit Lions",
+      "Chicago Bears"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kyle Orton, making his first start for Kansas City, outdueled Aaron Rodgers in Romeo Crennel's first game as the Chiefs' interim coach.",
+    "source": "https://nesn.com/2011/12/packers-quest-for-undefeated-season-stopped-by-romeo-crennels-chiefs/"
+  },
+  {
+    "id": "d20270101-02",
+    "league": "NFL",
+    "category": "big moments",
+    "difficulty": 1,
+    "tags": [
+      "NFC North"
+    ],
+    "question": "Detroit's first win under Dan Campbell came in December 2021, when Jared Goff hit an 11-yard touchdown pass as time expired to beat Minnesota 29-27. Who caught it?",
+    "answers": [
+      "Amon-Ra St. Brown",
+      "Josh Reynolds",
+      "T.J. Hockenson",
+      "D'Andre Swift"
+    ],
+    "correctIndex": 0,
+    "explanation": "The walk-off score ended a 364-day winless stretch for Detroit and was an early sign of the breakout for St. Brown, a 2021 fourth-round rookie.",
+    "source": "https://www.cbssports.com/nfl/news/lions-stun-vikings-with-walk-off-touchdown-claim-first-win-of-2021-season-and-first-victory-in-365-days"
+  },
+  {
+    "id": "d20270101-03",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 1,
+    "tags": [
+      "NFC North"
+    ],
+    "question": "Adrian Peterson slid a bit in the 2007 NFL Draft amid concerns about his durability at Oklahoma. With which overall pick did Minnesota take him?",
+    "answers": [
+      "7th",
+      "4th",
+      "5th",
+      "9th"
+    ],
+    "correctIndex": 0,
+    "explanation": "Peterson rewarded the Vikings right away, running for 1,341 yards and winning AP Offensive Rookie of the Year.",
+    "source": "https://www.newson6.com/story/5e3688242f69d76f6209e426/vikings-grab-rb-peterson-with-no-7-pick"
+  },
+  {
+    "id": "d20270101-04",
+    "league": "NFL",
+    "category": "super bowl",
+    "difficulty": 2,
+    "tags": [
+      "NFC North"
+    ],
+    "question": "Rex Grossman threw one touchdown pass in Super Bowl 41, a 4-yard strike late in the first quarter that put Chicago up 14-6. Who caught it?",
+    "answers": [
+      "Muhsin Muhammad",
+      "Bernard Berrian",
+      "Desmond Clark",
+      "Rashied Davis"
+    ],
+    "correctIndex": 0,
+    "explanation": "Indianapolis scored the next 16 points in the rain in Miami; tight end Desmond Clark led the Bears with six catches that night.",
+    "source": "https://www.pro-football-reference.com/boxscores/200702040chi.htm"
+  },
+  {
+    "id": "d20270101-05",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 2,
+    "tags": [
+      "NFC North"
+    ],
+    "question": "When Jay Cutler left the January 2011 NFC Championship Game against Green Bay with a knee injury, which veteran quarterback came in first, before Caleb Hanie took over?",
+    "answers": [
+      "Todd Collins",
+      "Kyle Orton",
+      "Rex Grossman",
+      "Brian Griese"
+    ],
+    "correctIndex": 0,
+    "explanation": "Collins went three-and-out on both of his series, and Hanie replaced him late in the third quarter and threw two interceptions in the 21-14 loss.",
+    "source": "https://www.spokesman.com/stories/2011/jan/24/third-string-qb-nearly-saves-bears"
+  },
+  {
+    "id": "d20270101-06",
+    "league": "NFL",
+    "category": "draft history",
+    "difficulty": 2,
+    "tags": [
+      "NFC North"
+    ],
+    "question": "Green Bay stunned its own star by trading up four spots to No. 26 in the 2020 NFL Draft to select Utah State quarterback Jordan Love. Which team did the Packers trade with?",
+    "answers": [
+      "Miami Dolphins",
+      "Seattle Seahawks",
+      "Baltimore Ravens",
+      "Tennessee Titans"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Packers sent Miami the No. 30 pick and a fourth-rounder, No. 136, to move up for Aaron Rodgers' eventual successor.",
+    "source": "https://www.nfl.com/news/green-bay-packers-trade-up-to-get-qb-jordan-love-at-26-0ap3000001110924"
+  },
+  {
+    "id": "d20270101-07",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "tags": [
+      "NFC North"
+    ],
+    "question": "Minnesota traded a third-round pick to New England to bring Randy Moss back in October 2010, then waived him less than a month later. Which team claimed him?",
+    "answers": [
+      "Tennessee Titans",
+      "New York Jets",
+      "Oakland Raiders",
+      "Dallas Cowboys"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tennessee claimed him on Nov. 3, 2010, making the Titans his third team of that season after he had opened it in New England.",
+    "source": "https://www.foxsports.com/stories/nfl/titans-claim-moss-off-waivers"
+  },
+  {
+    "id": "d20270101-08",
+    "league": "NFL",
+    "category": "records",
+    "difficulty": 3,
+    "tags": [
+      "NFC North"
+    ],
+    "question": "Brandon Marshall set Bears single-season records with 118 catches in 2012, his first year in Chicago. How many receiving yards did he finish with?",
+    "answers": [
+      "1,508",
+      "1,421",
+      "1,464",
+      "1,552"
+    ],
+    "correctIndex": 0,
+    "explanation": "Marshall ranked third in the NFL in receiving yards that season, behind Calvin Johnson and Andre Johnson, and his 118 catches tied Wes Welker for second.",
+    "source": "https://www.chicagobears.com/news/reviewing-bears-season-by-the-numbers-9300056"
+  },
+  {
+    "id": "d20270101-09",
+    "league": "NFL",
+    "category": "stat line",
+    "difficulty": 3,
+    "tags": [
+      "NFC North"
+    ],
+    "question": "Ndamukong Suh won 2010 AP Defensive Rookie of the Year for Detroit with 48 of the 50 votes. How many sacks did he have that season?",
+    "answers": [
+      "10",
+      "8",
+      "8.5",
+      "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "Suh's 10 sacks led all NFL defensive linemen, rookie or veteran; New England's Devin McCourty received the other two votes.",
+    "source": "https://www.nfl.com/news/lions-dt-suh-s-stellar-season-rewarded-with-ap-rookie-honor-09000d5d81e21a19"
+  },
+  {
+    "id": "d20270101-10",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 3,
+    "tags": [
+      "NFC North"
+    ],
+    "question": "Kirk Cousins signed a fully guaranteed three-year contract with Minnesota in March 2018. What was its base value?",
+    "answers": [
+      "$84 million",
+      "$72 million",
+      "$90 million",
+      "$78 million"
+    ],
+    "correctIndex": 0,
+    "explanation": "Every dollar of the $84 million was guaranteed at signing, and incentives could push the deal to about $90 million.",
+    "source": "https://www.nfl.com/news/inside-kirk-cousins-historic-contract-with-minnesota-vikings-0ap3000000921414"
+  }
+]
