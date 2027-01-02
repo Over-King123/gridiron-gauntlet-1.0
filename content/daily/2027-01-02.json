@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d20270102-01",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "With Tua Tagovailoa in concussion protocol, which rookie seventh-round pick started Miami's 34-31 wild-card loss at Buffalo in January 2023?",
+    "answers": [
+      "Skylar Thompson",
+      "Teddy Bridgewater",
+      "Mike Glennon",
+      "Tyler Huntley"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thompson, a 2022 seventh-rounder from Kansas State, got the start with Teddy Bridgewater nursing a dislocated finger on his throwing hand, and Miami nearly pulled the upset.",
+    "source": "https://www.espn.com/blog/miami-dolphins/post/_/id/34038/dolphins-rookie-skylar-thompson-leaning-on-jets-game-as-he-prepares-for-first-playoff-start"
+  },
+  {
+    "id": "d20270102-02",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 1,
+    "question": "Pitt handed Clemson its only loss of the 2016 season, 43-42 at Death Valley in November. Which Panthers quarterback threw five touchdown passes in the upset?",
+    "answers": [
+      "Nathan Peterman",
+      "Kenny Pickett",
+      "Chad Voytik",
+      "Tom Savage"
+    ],
+    "correctIndex": 0,
+    "explanation": "Peterman threw for 308 yards and five scores, outlasting Deshaun Watson, who set an ACC record with 580 passing yards in the loss.",
+    "source": "https://pittsburghpanthers.com/news/2016/11/12/Pitt_Stuns_No_2_Clemson_43_42.aspx"
+  },
+  {
+    "id": "d20270102-03",
+    "league": "FBS",
+    "category": "players and careers",
+    "difficulty": 1,
+    "question": "Notre Dame's starting quarterback in the January 2025 national title game, Riley Leonard, had transferred in from which school?",
+    "answers": [
+      "Duke",
+      "Virginia",
+      "Wake Forest",
+      "North Carolina"
+    ],
+    "correctIndex": 0,
+    "explanation": "Leonard committed to Notre Dame out of the transfer portal in December 2023 and led the Irish to the title game in his only season there, a 34-23 loss to Ohio State.",
+    "source": "https://www.espn.com/college-football/story/_/id/39097021/duke-qb-riley-leonard-announces-transfer-notre-dame"
+  },
+  {
+    "id": "d20270102-04",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 2,
+    "question": "Lamar Jackson's 1,206 rushing yards led Baltimore to an NFL-record 3,296 team rushing yards in 2019. Which Raven also topped 1,000, finishing with 1,018?",
+    "answers": [
+      "Mark Ingram",
+      "Gus Edwards",
+      "Justice Hill",
+      "J.K. Dobbins"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ingram, in his first season in Baltimore after leaving New Orleans, reached 1,000 in a Week 16 win at Cleveland, the third 1,000-yard season of his career.",
+    "source": "https://www.cbssports.com/nfl/news/lamar-jackson-had-an-mvp-reaction-to-learning-ravens-mark-ingram-had-reached-1000-rushing-yards/"
+  },
+  {
+    "id": "d20270102-05",
+    "league": "NFL",
+    "category": "big games",
+    "difficulty": 2,
+    "question": "Jalen Hurts threw one touchdown pass in Super Bowl 57, a 45-yarder on the first play of the second quarter. Who caught it?",
+    "answers": [
+      "A.J. Brown",
+      "DeVonta Smith",
+      "Dallas Goedert",
+      "Quez Watkins"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hurts also ran for 70 yards, a Super Bowl record for a quarterback, and three touchdowns in Philadelphia's 38-35 loss to Kansas City.",
+    "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-strike-on-first-play-of-second-quarter-with-a-45-yard-bomb-to-a-j-brown"
+  },
+  {
+    "id": "d20270102-06",
+    "league": "FBS",
+    "category": "awards",
+    "difficulty": 2,
+    "question": "Alabama's Najee Harris won the 2020 Doak Walker Award over two finalists. One was Clemson's Travis Etienne. Who was the other?",
+    "answers": [
+      "Breece Hall",
+      "Kyren Williams",
+      "Javonte Williams",
+      "Jaret Patterson"
+    ],
+    "correctIndex": 0,
+    "explanation": "Iowa State's Hall was a sophomore finalist; Harris won it after leading the nation with 24 rushing touchdowns on 1,387 yards.",
+    "source": "https://bleacherreport.com/articles/2925874-najee-harris-wins-2020-doak-walker-award-over-travis-etienne-breece-hall"
+  },
+  {
+    "id": "d20270102-07",
+    "league": "FBS",
+    "category": "players and careers",
+    "difficulty": 2,
+    "question": "Bo Nix's top target at Oregon in 2023 caught 81 passes for 1,383 yards and 14 touchdowns. Who was he?",
+    "answers": [
+      "Troy Franklin",
+      "Tez Johnson",
+      "Traeshon Holden",
+      "Terrance Ferguson"
+    ],
+    "correctIndex": 0,
+    "explanation": "Franklin's 81 catches set an Oregon single-season record that teammate Tez Johnson passed in the Fiesta Bowl, finishing with 86.",
+    "source": "https://goducks.com/news/2024/1/12/football-season-in-review-wr-te"
+  },
+  {
+    "id": "d20270102-08",
+    "league": "NFL",
+    "category": "players and careers",
+    "difficulty": 3,
+    "question": "Ezekiel Elliott led the NFL with 1,631 rushing yards as a 2016 rookie. Who finished second, with 1,313?",
+    "answers": [
+      "Jordan Howard",
+      "DeMarco Murray",
+      "LeSean McCoy",
+      "Le'Veon Bell"
+    ],
+    "correctIndex": 0,
+    "explanation": "Chicago's Howard, taken 150th overall that spring, made it the first time two rookies finished first and second in the rushing race.",
+    "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ezekiel-elliott-jordan-howard-first-nfl-rookies-to-finish-1-2-in-rushing"
+  },
+  {
+    "id": "d20270102-09",
+    "league": "NFL",
+    "category": "draft",
+    "difficulty": 3,
+    "question": "In which round did Detroit draft USC receiver Amon-Ra St. Brown in 2021?",
+    "answers": [
+      "4th",
+      "2nd",
+      "3rd",
+      "5th"
+    ],
+    "correctIndex": 0,
+    "explanation": "St. Brown went 112th overall, and he has made a point of reciting the 16 receivers drafted ahead of him.",
+    "source": "https://www.nfl.com/news/lions-select-usc-wr-amon-ra-st-brown-in-fourth-round"
+  },
+  {
+    "id": "d20270102-10",
+    "league": "FBS",
+    "category": "big games",
+    "difficulty": 3,
+    "question": "With McKenzie Milton injured, which redshirt freshman quarterback threw for 348 yards as UCF rallied from 38-21 down at halftime to beat Memphis 56-41 in the 2018 AAC title game?",
+    "answers": [
+      "Darriel Mack Jr.",
+      "Noah Vedral",
+      "Dillon Gabriel",
+      "Brandon Wimbush"
+    ],
+    "correctIndex": 0,
+    "explanation": "Making just his second start, Mack also ran for four second-half touchdowns as the Knights stretched their winning streak to 25 games.",
+    "source": "https://www.cbssports.com/college-football/news/mack-shines-no-7-ucf-beats-memphis-56-41-for-aac-title"
+  }
+]
